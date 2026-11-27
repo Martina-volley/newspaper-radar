@@ -1,0 +1,121 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-11-27</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body><div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 11 / 27 · 平日版</small></div></div><header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">AI 寫程式的驗收關卡；決策模型走向專用服務</p><p>Anthropic 公開 API 遷移的影子比對方法；Qwen 上線結構化決策模型，Google 研究提醒助手別順著片面敘事下判斷。</p><div class="hero-meta"><span>2026 年 11 月 27 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header><div class="wrap layout"><aside><strong>本期目錄</strong><a href="#focus">今天焦點</a><a href="#must-read">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 11 月 27 日台灣時間 09:50。近 24 小時未查得足以取代以下選題、且有一手資料可核實的重大新發布，因此回看 72 小時：本期四則消息均於 11 月 25 日公布。公開成績與成本改善屬發布方數據，尚未獨立重測；場域案例均為假設試點。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2>
+<h3>Anthropic 把 Messages API 搬到 Rust：真正難的是讓新舊系統說同一種話</h3>
+<p>Anthropic 11 月 25 日公開其 Messages API 從 Python 遷至 Rust 的工程經驗。API 不只轉送問題：它會驗證請求、組裝提示、計算用量，並把模型輸出分成文字、思考與工具呼叫。只要新系統少帶一段工具說明，請求仍可能成功，回答卻已改變。團隊在 4 月的測試通過率約 98%，拿實際流量比較時，最初僅約四分之一的輸入能與舊版一致；兩個百分比的分母不同，不能當作測試「失準 73 個百分點」。</p>
+<p>關鍵做法是<strong>影子比對</strong>：正式請求仍由舊系統服務，Rust 版本用相同輸入跑流程；模型只執行一次，再把同一份輸出重播給 Rust，比較模型前後各步驟。如此避開模型回答本身的不確定性，也避免客戶請求被重複計費。團隊用差異位置與長度建立特徵，不讀取客戶內容；當代理找出修正，工程師仍會否決只讓測試過關、未解決根因的改動。輸入一致率後來達 99.6%，但圖表中的比較樣本與範圍曾變動。</p>
+<p>Anthropic 稱遷移後每請求 CPU 用量下降約 70%，首 token 中位等待時間縮短約 20%，服務不中斷。兩者的觀測區域、期間與流量不同，應視為廠商特定系統的結果。對企業最可移植的教訓是：<strong>AI 可以加速重寫；驗收能力決定能否安全切換。</strong></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.anthropic.com/research/migrating-api-to-rust">來源：Anthropic 工程文章｜11 月 25 日</a></p>
+<h3>Qwen 上線決策模型：把高頻判斷做成獨立服務</h3>
+<p>QwenCloud 的模型更新紀錄顯示，11 月 25 日上線 <code>decision-model</code>，接收文字、圖片或業務脈絡，輸出分類、是／否判斷、評分及信心分布；官方列舉工單分派、內容審核、代理路由與結果檢查。服務目前列明可用區域為新加坡與北京。這是<strong>結構化決策模型的服務發布</strong>，不是通用聊天模型推出，也沒有足夠公開資料證明它在所有企業判斷題上優於既有模型。</p>
+<p>技術選型應測「錯誤的代價」：例如工單分錯隊伍，比回答慢一秒更傷營運。團隊須用帶標準答案的本地樣本，檢查不同類別的誤判、信心是否校準、延遲及人工覆核量；涉及資料跨境時還要核對部署區域與契約。機率輸出只是決策輔助，不能當成無須覆核的真實概率。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://docs.qwencloud.com/changelog/models">來源：QwenCloud 模型更新紀錄｜11 月 25 日</a></p>
+</section><section id="must-read"><h2><span class="num">02</span>不能錯過</h2>
+<h3>Google 用「有答案的模擬社交情境」測 AI 建議</h3>
+<p>Google Research 11 月 25 日發表可驗證社交推理評測：先在多代理模擬中設定某人的隱藏動機，再讓被測助手只聽使用者的主觀描述，推斷對方意圖。研究對 12 個模型測試，發現模型容易受敘述立場影響，問澄清問題的能力也未被充分運用；團隊公開框架與逾 2 萬筆生成案例。這揭露客服、HR 或個人建議常見的資料缺口，但模擬人物與真實組織衝突不同，不能把分數直接當職場診斷能力。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/">來源：Google Research 研究說明｜11 月 25 日</a></p>
+<h3>Copilot 程式碼審查的預設付費對象將改變</h3>
+<p>GitHub 11 月 25 日公告：若 Copilot Business／Enterprise 組織尚未選定有授權成員的審查費用由誰負擔，<strong>12 月 30 日起</strong>預設改由儲存庫所屬組織支付；已明確選 Member 或 Organization 者維持原設定。組織付費還需啟用 AI Credits 付費使用；不符合條件的帳戶會設為 Member。這是未來生效的帳務變更，不是今天已增加費用。管理員應先確認設定與預算責任。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/">來源：GitHub Changelog｜11 月 25 日</a></p>
+</section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2>
+<h3>工廠資訊系統：舊新服務並跑，先比輸出再切流量</h3>
+<p><strong>假設試點：</strong>設備維護平台要重寫異常告警 API，舊服務仍負責正式告警。新服務在隔離環境讀取同一批去識別化事件，逐欄比較告警等級、設備代碼、時間戳與通知對象；外部訊息只由舊服務送出，避免重複派工。記錄不一致率、漏報率、延遲、CPU 成本與工程師覆核時間，再由維運與資安負責人批准分批切換。Anthropic 的影子比對提供方法，70% 節省幅度不能照搬。</p>
+<h3>客服分流：先讓模型整理事實，再讓人決定有爭議的判斷</h3>
+<p><strong>假設試點：</strong>客訴文字夾雜照片與「對方故意刁難」等主觀描述。決策模型可先把可觀察事實、產品類別與緊急程度分欄，低信心案例交人工；客服助手先追問缺少的訂單、故障時間與照片來源，不替任何人判定動機。用歷史已結案案件測錯誤轉派率、人工接手時間與客戶二次申訴，並讓客服主管核准處理規則。Google 的評測提醒我們，清楚說出不確定性比順著單方敘事更重要。</p>
+</section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2>
+<h3>重寫服務的價值，落在可驗收的效能與風險降低</h3>
+<p><strong>本報分析：</strong>企業願為較低基礎設施費用與不中斷的系統升級付款；若 AI 服務只交付新程式碼，客戶仍得自行承擔切換風險。可延伸的服務是提供影子流量、差異定位、隱私保護、逐步切換與回退機制，按導入專案及持續監測收費。商業成立條件是實際流量驗收通過，且總成本低於保留舊系統的代價。</p>
+<h3>決策模型與程式審查，讓費用更靠近業務責任單位</h3>
+<p><strong>本報分析：</strong>工單分流若能減少錯派，付款理由是每件合格處理的總成本，而非模型呼叫次數；需要把人工審核與跨區資料治理計入。GitHub 的預設帳務變更則把未指定的審查費用引向儲存庫組織，可能促使主管設審查預算與使用門檻。兩者都顯示 AI 支出要對應到可驗收的流程成果；目前沒有公開證據可推論普遍節省或營收成長。</p>
+</section><section id="sources"><h2>查核範圍與來源</h2>
+<p>查核至 2026 年 11 月 27 日台灣時間 09:50。近 24 小時未找到足夠一手證據支持的新焦點，故回看 72 小時；下列四篇一手來源均標示 11 月 25 日。廠商改善數據與研究結果尚未獨立重測；假設試點與本報分析已標明。</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.anthropic.com/research/migrating-api-to-rust">Anthropic：Messages API 遷移至 Rust</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://docs.qwencloud.com/changelog/models">QwenCloud：模型更新紀錄</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/">Google Research：可驗證社交推理</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/">GitHub：Copilot 程式碼審查帳務預設</a></li>
+</ul>
+</section></main></div><footer><div class="wrap">你的AI觀察雷達 · 2026-11-27 · 資料與分析已分別標示</div></footer></body></html>
