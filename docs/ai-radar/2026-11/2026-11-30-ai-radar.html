@@ -1,0 +1,123 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-11-30</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body><div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 11 / 30 · 平日版</small></div></div><header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">語音模型進入串流現場；百萬 token 仍要驗證</p><p>週末語音模型走向低延遲串流；GigaChat 4 補上長上下文與代理能力；開放權重帶來部署與授權的新取捨。</p><div class="hero-meta"><span>2026 年 11 月 30 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header><div class="wrap layout"><aside><strong>本期目錄</strong><a href="#focus">今天焦點</a><a href="#must-read">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 11 月 30 日台灣時間 09:46。週一涵蓋週末；本期主要更新為 11 月 27 日的語音模型發布與週末查核到的模型權重。另補上 11 月 26 日已公告、上期未收錄的 GigaChat 4，清楚標為較早發布。模型成績均為發布方測試，尚未由本報重測；場域案例為假設試點。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2>
+<h3>GigaAM 把語音辨識推向串流：延遲與錯字率要一起看</h3>
+<p>GigaChat 團隊 11 月 27 日發布 GigaAM-v4 與 Multilingual-v2，開放模型與程式碼。新聲學編碼器採 Zapformer：中段將相鄰聲學影格合併，減少計算；串流模式則以 160、320 或 640 毫秒的音訊區塊逐步輸出文字。Multilingual-v2 支援 21 種辨識語言，可指定語言或自動判別，並同時產出原始與加上標點、數字格式的文字。團隊稱預訓練語音涵蓋逾百種語言，但最終辨識訓練只用其中 21 種；預訓練的語言覆蓋不能直接視為產品支援清單。這是語音轉文字模型，不能直接推論其對話理解能力。</p>
+<p>官方在九組俄語測試中，GigaAM-v4 RNN-T 的串流字錯率，區塊從 160 增至 640 毫秒時由 9.53% 降至 7.85%。字錯率計算插入、刪除與替換的詞數；數值越低越好。較長區塊讓模型多看未來聲音，也增加等待；這是品質與延遲的交換。21 語完整音檔測試的平均字錯率為 3.96%，但語言、語料及加權方式由團隊設定；不能拿來宣稱台灣國語、台語或工廠噪音環境的表現。導入前應用現場錄音分語言、口音、噪音與專有名詞測試。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://giga.chat/blog/posts/giga-am-v4">來源：GigaChat 官方技術文章｜11 月 27 日</a></p>
+<h3>補看 GigaChat 4：百萬 token 與代理能力，仍需分開驗證</h3>
+<p>11 月 26 日公布、上期未收錄的 GigaChat 4 有 37B 與 708B 兩種規模；技術報告詳述 708B 版本：每個 token 啟用約 41B 參數，原生上下文上限 1,048,576 token，單一權重可切換 Instant 與 Reasoning。架構結合 Gated DeltaNet 與稀疏注意力；後者每次選取 2,048 個較相關的歷史 token，以控制長文件計算量。FP8 推論權重已在 Hugging Face 釋出，標示 MIT 授權。</p>
+<p>發布方在其 Terminal-Bench 2.0 設定中報告，Reasoning 模式得分 71.26%，舊版 GigaChat 3.5 為 30.30%；這顯示其自測代理任務明顯改善，卻不等於企業任務成功率。百萬 token 是可容納的長度，能否在長合約中準確找回一條條款，仍須測資訊位置、檢索正確率、回應時間與 GPU 成本。稀疏注意力降低長文推論負擔，卻可能略過關鍵細節，故測試應刻意把答案放在文件開頭、中段與尾端。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://giga.chat/blog/posts/gigachat-4">來源：GigaChat 4 官方公告｜11 月 26 日</a> · <a target="_blank" rel="noopener noreferrer" href="https://giga.chat/blog/en/posts/gigachat-4-tech-report">708B 技術報告</a> · <a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B">模型卡與權重</a></p>
+</section><section id="must-read"><h2><span class="num">02</span>不能錯過</h2>
+<h3>開放圖像權重更貼近設計工作流</h3>
+<p>inclusionAI 的 Ming-Image-0.2-Design 模型卡在週末查核時已提供 6B 圖像生成權重、推論範例與 MIT 授權。團隊主張新版改善複雜構圖、文字繪製，也能把設計圖拆成可後製的圖層；其榜單名次引用 11 月 25 日的評測快照，不能當成 11 月 30 日的新排名。官方驗證配置為一張 80 GiB 顯示記憶體的 GPU；「權重可下載」與「一般設計部門可低成本部署」仍有距離。商品圖若含價格、規格或商標文字，仍須由設計與法務逐項校對。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design">來源：inclusionAI 模型卡｜週末查核</a></p>
+<h3>醫療多模態研究模型公開，但臨床用途仍要本地驗證</h3>
+<p>上海人工智慧實驗室的 Sage-Med-Preview 模型卡已提供權重與推論指引，論文於 11 月 25 日發表。模型以文字和影像回答醫療問題、草擬報告；團隊稱在 31 項公開醫療多模態基準的平均分為 58.26。作者也指出部分報告生成評測與訓練資料重疊，且臨床應用需專業審核與目標場域驗證。這些數據不足以支持自動診斷或直接上線；模型卡未明列可依賴的通用商用授權，採用前應再查權利條款。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/internlm/Sage-Med-Preview">來源：Sage-Med-Preview 模型卡</a> · <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2611.34575">原論文｜11 月 25 日</a></p>
+</section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2>
+<h3>產線交班：把錄音轉成可追溯紀錄</h3>
+<p><strong>假設試點：</strong>跨國廠區的維修工程師以英語口述設備編號、故障現象與處置時間。先在廠內保留原音，讓 GigaAM 產生附時間戳的逐字稿，再由值班主管核對設備代碼與關鍵數字，確認後才進工單。試點應量測關鍵詞錯誤率、從說話到文字出現的延遲、人工修訂分鐘數，以及噪音升高時的漏記率。官方英文串流測試在 640 毫秒區塊下字錯率仍約 8.49%，現場不能免除人工核對；中文交班須先確認支援範圍，不能照搬英俄語成績。</p>
+<h3>文件審閱：長上下文先做有答案的測試</h3>
+<p><strong>假設試點：</strong>採購團隊要比對數十份設備契約的保固與驗收條款。把文件權限與版本先整理好，讓 GigaChat 4 找出條款並附原文位置，法務與採購人員再核對、決定是否採納。用人工已標註的契約量測引用正確率、遺漏率、每案推論費用及覆核時間；若只把全部 PDF 塞進百萬 token 視窗，缺少來源定位，仍可能得到看似完整的錯誤摘要。</p>
+</section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2>
+<h3>本地語音模型的價值，取決於人工校對能省多少</h3>
+<p><strong>本報分析：</strong>工廠與客服願付費的不是辨識模型本身，而是交班或通話紀錄能更快入系統、錯誤責任可追溯。可延伸為「廠內部署＋專有名詞字典＋人工覆核介面」的導入與維護服務。採購判斷應比較完整流程成本：運算設備、音訊保存、校對工時與漏記造成的返工；若模型不支援現場語言，商業價值便不成立。</p>
+<h3>開放權重擴大選擇，也把整合與授權責任交給採用者</h3>
+<p><strong>本報分析：</strong>GigaChat 4、Ming-Image 的權重開放，讓企業可談自建服務與資料留存；代價是 GPU、部署、評測與資安維運。Sage-Med 則提醒高風險領域不能只看榜單：資料來源、授權、臨床驗證與人工覆核會成為額外成本。能收費的服務可能是依場域建立測試集、權限控管與持續監測，而非單純包裝模型呼叫；目前沒有本報實測可證明成本節省。</p>
+</section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2>
+<p>查核至 2026 年 11 月 30 日台灣時間 09:46。週末主要新資料以 11 月 27 日公告及可查核的模型卡為主；GigaChat 4 為 11 月 26 日漏收的補看，Sage-Med 論文為 11 月 25 日背景。模型與基準成績均出自發布方，未獨立重測；場域與商業延伸皆已標明為假設或分析。</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://giga.chat/blog/posts/giga-am-v4">GigaChat：GigaAM-v4 與 Multilingual-v2</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://giga.chat/blog/posts/gigachat-4">GigaChat：GigaChat 4 官方公告</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://giga.chat/blog/en/posts/gigachat-4-tech-report">GigaChat：GigaChat 4 技術報告</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/ai-sage/GigaChat4-708B-A41B">GigaChat 4 模型卡</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design">inclusionAI：Ming-Image-0.2-Design 模型卡</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/internlm/Sage-Med-Preview">Sage-Med-Preview 模型卡</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2611.34575">Sage-Med 論文</a></li>
+</ul>
+</section></main></div><footer><div class="wrap">你的AI觀察雷達 · 2026-11-30 · 資料與分析已分別標示</div></footer></body></html>
