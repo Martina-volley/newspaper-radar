@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-03</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 03 · 平日版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">開放網頁代理學會從操作回饋，程式審查開始找隱含規則</p><p>Ai2 釋出 MolmoWeb 2；Anthropic 測試 AI 尋找邏輯漏洞，ServiceNow 揭示多語語音代理的落差。</p><div class="hero-meta"><span>2026 年 12 月 3 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期目錄</strong><a href="#focus">今天焦點</a><a href="#must-read">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 3 日台灣時間 09:48。主窗為前 24 小時；本期主要公告均標示 12 月 2 日。以下成績來自發布方的測試，未經本報重測；場域案例均為假設試點。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><h3>MolmoWeb 2：開放網頁代理開始從「照做」轉向「做完再學」</h3><p>Ai2 12 月 2 日釋出 <strong>MolmoWeb 2</strong> 三種規模的視覺網頁代理，包括 4B、9B 與 27B，並公開權重、訓練資料、程式碼及評測工具。這裡的「視覺」指代理看網頁畫面，再像人一樣點擊、輸入和捲動；它不依賴網站額外提供專用 API。模型以 Qwen3.5 多模態模型為底，經兩階段監督訓練後，再於真實網站嘗試任務，用模型裁判回饋做強化學習。非同步訓練讓快慢不同的瀏覽任務能交錯完成；Ai2 稱每個訓練步驟約比同步方式快 3 倍，這是訓練效率，不等於使用者操作網站快 3 倍。</p><p>Ai2 報告，27B 版在 Online-Mind2Web 的任務成功率由監督訓練後的 <strong>64.8% 升至 75.3%</strong>；在較長流程的 Odysseys，完美完成率由 <strong>37.8% 升至 46.0%</strong>。這是同團隊、同系列模型的訓練階段對照，較能看出強化學習的貢獻；跨產品分數仍受網站版本、工具設定與裁判方式影響。另一項拒絕不當要求的測試得到 95.5%，只代表該測試集表現。若要接企業後台，還須測畫面改版、權限邊界、個資處理、人工確認與每件成功任務的成本。</p><p><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/blog/allenai/molmoweb2">來源：Ai2 官方發布｜12 月 2 日</a> · <a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/collections/allenai/molmoweb2">模型與權重集合</a></p><h3>AI 找程式邏輯漏洞：能推想規則，也會漏掉關鍵前提</h3><p>Anthropic 12 月 2 日公布一組 <strong>21 個已修補的歷史邏輯漏洞</strong>研究。邏輯漏洞是程式違反原本應成立的業務或安全規則，卻未必當機，傳統以崩潰訊號找錯的工具不容易發現。研究讓 Claude Mythos 5 在未提示漏洞規則的「盲測」中審查程式、執行測例，三次嘗試合計找回 <strong>11/21</strong>；若先給出應遵守的規則，則為 <strong>20/21</strong>。以模型產生模糊測試判準或結合符號執行的複雜流程，在同一盲測設定中都未找回目標漏洞。</p><p>這說明模型有能力從程式推測部分隱含規則，也說明<strong>規則是否明確</strong>仍大幅左右結果。樣本只有四個開源專案的歷史漏洞，舊案例可能進入模型訓練資料；研究亦以未修補與已修補版本的輸出差異判分，並非直接證明所有發現都有安全影響。團隊另報告在 Caliptra 韌體更新流程找到已修補的 CVE-2026-11835。企業可先把 AI 用於提出可重現的測例與疑點，交由工程師確認影響、修補與揭露時序。</p><p><a target="_blank" rel="noopener noreferrer" href="https://www.anthropic.com/research/finding-logic-bugs">來源：Anthropic 研究｜12 月 2 日</a></p></section><section id="must-read"><h2><span class="num">02</span>不能錯過</h2><h3>英文語音代理排行，不能直接拿來選多語客服</h3><p>ServiceNow AI 12 月 2 日發布 <strong>EVA-Multilingual</strong>：213 個企業語音情境擴至九種語言，測試六套語音代理。團隊觀察到英文領先的系統，換語言後名次與任務完成率可能改變；字母與數字同音、拼寫產品代號、語氣和後台英文欄位，是常見失誤來源。這批題目由英文情境在地化、使用模擬來電和模型裁判，且<strong>沒有華語</strong>。台灣客服若要導入，仍得自行加入華語、台語口音、雜音和真實產品代碼的測試。</p><p><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual">來源：ServiceNow AI 技術發布｜12 月 2 日</a></p><h3>Dots 擴大使用範圍，授權與確認流程成為產品的一部分</h3><p>OpenAI 12 月 2 日更新發行紀錄：Dots 已向支援地區的 <strong>18 歲以上 Plus 用戶</strong>開放，歐洲經濟區、英國與瑞士的合資格 Pro 用戶也可使用；工作活動檢視功能仍逐步推出。同步公布的安全卡稱，Plus 版本主要使用 GPT-6.2 Sol，測試涵蓋約 120 種消費應用流程，也設計具模糊指令與複雜權限的職場對抗題。這是受測設定與可用範圍的資訊，不能推成所有企業工作都已安全自動化。跨網站登入、寄信或更動紀錄時，確認點與操作紀錄應一起設計。</p><p><a target="_blank" rel="noopener noreferrer" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">來源：OpenAI 發行紀錄｜12 月 2 日</a> · <a target="_blank" rel="noopener noreferrer" href="https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus">Dots 擴大部署安全卡</a></p><h3>安全審查公開一部分「反方意見」</h3><p>Anthropic 12 月 2 日公開其內部團隊對<strong>今年 8 月風險報告</strong>的對抗式審查節錄，並附審查程序說明。這是既有報告的審查材料公開，不是新風險報告，也不是新政策版本；目前列出的 RSP 仍為 7 月生效的 3.4 版。採購前沿模型時，除看廠商結論，也可要求其說明反對意見、未解風險與後續驗證責任。</p><p><a target="_blank" rel="noopener noreferrer" href="https://www.anthropic.com/responsible-scaling-policy">來源：Anthropic RSP 與風險報告頁｜12 月 2 日更新</a></p></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><h3>設備供應商入口：先讓代理查完，再由人送出</h3><p><strong>假設試點：</strong>設備維修人員要在供應商網站查保固、零件替代料與交期，資訊散在多個頁面。可讓 MolmoWeb 2 類代理以測試帳號讀取畫面、彙整附來源截圖的候選答案；訂料、改地址及提交工單前停下，交由授權人確認。先準備已知答案的工單與權限分層，量測完整查詢率、錯誤點擊、價格／料號抄錄錯誤、人工返工及每件合格查詢成本。網站條款、登入授權與截圖中的客戶資料也要納入試點審查。</p><h3>韌體更新審查：檢查「驗過的檔」是否就是「寫入的檔」</h3><p><strong>假設試點：</strong>工控設備團隊在韌體更新模組加入 AI 程式審查，先列出必須成立的規則：簽章驗證過的映像與最後寫入的映像相同、版本不得倒退、失敗要安全回復。讓代理提出可能違反規則的路徑與可重現測例，再由安全工程師在隔離環境重跑、確認風險並決定修補。以有效缺陷比例、重現時間、誤報工時和回歸測試結果驗收；AI 的建議不能取代簽核或上線測試。</p></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><h3>網頁代理的收費單位，可能從「呼叫一次」走向「完成一件」</h3><p><strong>本報分析：</strong>供應商入口與企業後台常缺 API，視覺代理降低接入門檻，服務商可收流程設定、專屬評測、權限控管與維護費。客戶真正願意付費的，是經人工抽查仍正確的查詢或工單；定價若只看模型呼叫次數，無法反映畫面改版、失敗重試與人工覆核成本。可先從只讀流程試點，再依實測成功率決定是否擴至寫入操作。</p><h3>品質驗證會成為獨立預算項目</h3><p><strong>本報分析：</strong>邏輯漏洞與多語語音的例子都顯示，通用排行榜不足以代表單一企業的風險。可收費的工作包括整理業務規則、建立華語真實語料、重現程式缺陷，以及定期回歸測試。採購方宜按「經確認的有效發現」與「真實通話可完成的任務」衡量價值，同時計入專家審核、資料權利與修補成本；目前沒有資料可保證各產業的投資報酬。</p></section><section id="sources"><h2>查核範圍與來源</h2><p>查核至 2026 年 12 月 3 日台灣時間 09:48。以下一手資料均標示 12 月 2 日公告或更新；測試數據屬發布方、案例與商業延伸屬本報分析。</p><ul class="sources"><li><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/blog/allenai/molmoweb2">Ai2：MolmoWeb 2 發布與評測</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/collections/allenai/molmoweb2">Ai2：MolmoWeb 2 模型集合</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://www.anthropic.com/research/finding-logic-bugs">Anthropic：尋找邏輯漏洞研究</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual">ServiceNow AI：EVA-Multilingual</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">OpenAI：ChatGPT 發行紀錄</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus">OpenAI：Dots 擴大部署安全卡</a></li><li><a target="_blank" rel="noopener noreferrer" href="https://www.anthropic.com/responsible-scaling-policy">Anthropic：RSP 與風險報告更新</a></li></ul></section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-03 · 以公告與原始資料為準；場域與商業段落為分析。</div></footer></body></html>
