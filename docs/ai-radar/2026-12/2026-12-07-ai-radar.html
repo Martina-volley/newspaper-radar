@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-07</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 07 · 週一版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">手機代理學會從操作失敗改進，模型能力量測也在換尺</p><p>Microsoft 公開 Sico-GUI 手機代理；Anthropic 公布訓練趨勢，OpenAI 與 Anthropic 披露未公開模型發現的密碼學弱點。</p><div class="hero-meta"><span>2026 年 12 月 7 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期目錄</strong><a href="#focus">今天焦點</a><a href="#must-read">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 7 日台灣時間 09:45。週一涵蓋 12 月 4 日至 6 日的一手發布；本期沒有查到值得取代既有焦點的通用前沿模型新品。以下評測與合作資訊分別來自發布方，未經本報重測；場域與商業段落是分析或假設試點。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><h3>Sico-GUI：手機代理的進步，來自反覆收集「做錯在哪一步」</h3><p>Microsoft Sico 12 月 4 日釋出 <strong>Sico-GUI 0.8B、2B、4B、9B</strong> 四種權重，目標是操作 Android 圖形介面。模型讀取任務指令、目前截圖和先前步驟摘要，每次輸出一次點擊、輸入、捲動等結構化動作，再看新畫面繼續。以 4B 版為例，團隊從 Qwen3.5-4B 微調，經過七輪「模型執行任務→收集軌跡→補上未涵蓋或出錯的畫面→再訓練」。這個循環的價值在於把操作失敗轉成下一輪的資料，而非只擴大模型參數。</p><p>團隊在 <strong>AndroidWorld 116 項任務</strong>上報告三次執行平均成功率：4B 版 <strong>54.3%</strong>，對照基底模型 <strong>37.4%</strong>；9B 版 <strong>61.5%</strong>，對照 <strong>45.4%</strong>。這些是指定模擬環境與設定下的任務完成率，並非真實手機或企業 App 的驗收結果；即使 9B 也有近四成任務未完成。模型卡明列多步驟會累積錯誤，可能看錯畫面或誤稱完成。權重頁標示 MIT，但也提醒須遵守基底模型授權。企業若要試用，應先把可撤銷的動作、執行紀錄與真人確認設好，再測自己 App 的畫面變動與登入流程。</p><p><a href="https://huggingface.co/microsoft/Sico-GUI-4B" target="_blank" rel="noopener noreferrer">來源：Microsoft Sico 模型卡與評測｜12 月 4 日</a> · <a href="https://huggingface.co/microsoft/Sico-GUI-9B" target="_blank" rel="noopener noreferrer">9B 模型卡</a></p><h3>Anthropic 公開訓練趨勢：單看 loss，會漏掉強化學習帶來的能力</h3><p>Anthropic 首席科學家 Jared Kaplan 12 月 4 日公布該公司的<strong>預訓練 loss 趨勢</strong>，回應 OpenAI 將這個數值納入前沿模型發展節奏討論的提議。Loss 可粗略理解為模型在預測下一個文字單位時的平均錯誤；它在強化學習前即可量測，有助預估基礎模型強度。Kaplan 同時指出，後續強化學習能明顯提高解題和代理能力，卻幾乎不改變預訓練 loss。因此，若用單一 loss 門檻決定何時放慢開發，可能放過真正使模型更會執行任務的變化。</p><p>文中比較同系列 Sonnet 模型：三代的預訓練 loss 近似，Anthropic 內部綜合能力指標卻從 <strong>130、133 到 140</strong>。這是公司自有指標與資料，不能當成跨公司公開排行榜；兩家實驗室的 loss 資料集、單位不同，圖上高度也不能直接相減。Kaplan 建議把預訓練、訓練後能力、規避監督能力與 AI 加速研發的程度一起看。這是一套<strong>治理提議與研究資料公開</strong>，尚非共同採用的產業標準，也不是新 Claude 發布。</p><p><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener noreferrer">來源：Anthropic 研究文章｜12 月 4 日</a></p></section><section id="must-read"><h2><span class="num">02</span>不能錯過</h2><h3>未公開模型揭出密碼學弱點：目前能確認的邊界</h3><p>OpenAI 與 Anthropic 12 月 5 日聯合表示，雙方在測試<strong>尚未發布</strong>的模型時，各自發現保護網路的部分密碼學數學弱點，已向美國政府通報。兩家公司稱這<strong>不影響 NIST 後量子標準，對大眾沒有立即威脅</strong>；發現方法、具體演算法與時間線暫不公開，外界無法獨立評估受影響範圍。雙方計畫把自身系統遷移提前至 <strong>2027 年上半年</strong>，關鍵系統更早完成。這是廠商揭露的能力訊號與遷移計畫，不能寫成某款已上市模型能破解現行網路加密。企業現在可先盤點憑證、加密依賴和更新責任，待官方細節與標準指引再決定變更順序。</p><p><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener noreferrer">來源：OpenAI／Anthropic 聯合聲明｜12 月 5 日</a> · <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic 同文</a></p><h3>加州政府採購協議：AI 平台開始按用量爭取公共部門</h3><p>OpenAI 12 月 4 日宣布與加州達成全州協議，合資格州與地方機關可使用 ChatGPT Enterprise，<strong>每人每月平台費為零、使用費折半</strong>，且沒有最低席次或支出承諾。這是採購條件與可用資格，不代表所有機關已部署，也沒有公布節省工時或行政成效。文件審閱、預算整理等是官方列舉的可能用途；實際效益仍取決於資料分級、員工覆核和採購機關各自的流程。</p><p><a href="https://openai.com/index/expanding-ai-access-california-government/" target="_blank" rel="noopener noreferrer">來源：OpenAI 官方公告｜12 月 4 日</a></p></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><h3>現場維修手機：先讓代理做可核對的資料整理</h3><p><strong>假設試點：</strong>設備維修員在手機 App 裡查工單、上傳照片、填入機號與檢修結果。可用 Sico-GUI 在測試環境完成「開工單、比對欄位、產生待確認草稿」，送出工單與更動設備狀態仍由員工核准。先建立常見、畫面改版、網路中斷和權限不足四類測試，量測每百件正確完成數、錯填欄位、誤點不可撤銷按鈕與人工接手時間。代理若宣稱完成，系統還要查實際工單狀態；截圖和操作軌跡須依公司資料政策保存或刪除。</p><h3>資安與採購：用清單管理尚未明朗的模型能力風險</h3><p><strong>假設試點：</strong>企業資訊部門把對外服務、設備遠端連線與內部文件庫使用的加密方式列成清單，標明供應商、憑證更新週期及負責人。現階段先做盤點和可替換性測試，不根據未公開的研究臆測哪一套加密已失效。若採購生成式 AI，則要求服務商提供資料存取範圍、稽核紀錄和日後遷移說明；由資安主管決定優先級，以替換時間與停機風險作衡量。</p></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><h3>手機代理的收入，可能落在「驗收與維運」</h3><p><strong>本報分析：</strong>開放權重讓系統整合商較容易試做 Android 流程，但客戶付費的理由是減少重複操作與返工。可按已驗收的 App 流程、月操作量與維運服務收費；成本包含測試手機、畫面標註、版本更新、人工覆核與錯誤補救。App 每次改版都可能讓點擊座標失效，合約需寫明重測門檻。用每件<strong>無需返工的工單成本</strong>對照原流程，才知道代理是否有商業價值；公開基準的 61.5% 不能直接變成節省比例。</p><h3>公部門價格訊號：降低試用門檻，服務成本仍在</h3><p><strong>本報分析：</strong>加州協議移除每席固定平台費，讓小機關更容易從少量任務起步；使用量增加後，計費、資料治理、教育訓練和人工審核仍需預算。供應商競爭可能從單純帳號價格，轉向可稽核的流程整合與可量測的服務品質。採購方宜先選單一文件類型試行，記錄處理時間、錯誤更正與申訴量，再談擴大使用。公告沒有提供這些結果，以上是本報對採購模式的推論。</p></section><section id="sources"><h2>查核範圍與來源</h2><p>查核至 2026 年 12 月 7 日台灣時間 09:45；週末窗採用 12 月 4 日與 5 日發布的一手資料。模型數字來自 Microsoft 與 Anthropic 自述，密碼學細節尚未公開；假設試點未經現場實測。</p><ul class="sources"><li><a href="https://huggingface.co/microsoft/Sico-GUI-4B" target="_blank" rel="noopener noreferrer">Microsoft Sico：Sico-GUI-4B 模型卡</a></li><li><a href="https://huggingface.co/microsoft/Sico-GUI-9B" target="_blank" rel="noopener noreferrer">Microsoft Sico：Sico-GUI-9B 模型卡</a></li><li><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener noreferrer">Anthropic：模型能力量測研究</a></li><li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener noreferrer">OpenAI 與 Anthropic：密碼學聯合聲明</a></li><li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic：同一份聯合聲明</a></li><li><a href="https://openai.com/index/expanding-ai-access-california-government/" target="_blank" rel="noopener noreferrer">OpenAI：加州政府協議</a></li></ul></section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-07 · 以公告與原始資料為準；場域與商業段落為分析。</div></footer></body></html>
