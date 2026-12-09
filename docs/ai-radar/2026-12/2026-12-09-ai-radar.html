@@ -1,0 +1,114 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-09</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 09 · 平日版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">圖像修改走向分層，機器人模型比訓練效率</p><p>Google 發表可局部編修的 Nano Banana 3；Generalist 公布 GEN-1.6 的預訓練進展。科研搜尋與模型評測也有新線索。</p><div class="hero-meta"><span>2026 年 12 月 9 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 9 日台灣時間 09:54。主窗為前 24 小時；本期引用的公告均刊於 12 月 8 日。公告日與事件日分別標明；廠商評測未經本報重測，場域與商業延伸另標示。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Nano Banana 3：從生成一張圖，走向逐件修改</h3>
+<p>Google 12 月 8 日推出 <strong>Nano Banana 3</strong>。它能辨認畫面中的物件，讓使用者指定一個區域換材質、移位置或改文字，並將單張圖拆成背景、物件與文字等可編修層。API 與部分產品支援透明背景、SVG 可編輯文字及場景感知效果；原生輸出為 1K／2K，可再放大到 4K／8K。Google 表示多輪修改時，角色與版面更能保持一致，生成或編修影像帶有 SynthID 與 C2PA 來源資訊。服務自公告日起陸續進入 Gemini、Flow、付費 Gemini API 與合作工具，<strong>各產品功能與地區開放程度不同</strong>。</p>
+<p>技術價值在「局部可控」：設計師改包裝上的字，不必每次重畫商品與背景。但分層、字體和反光是否在企業素材上穩定，官方示例無法證明。測試時應固定原圖與修改指令，比較非目標區域變動、文字錯誤、產品外形一致率、每次返工與人工修圖時間。8K 是放大選項，不能直接視為原生細節或印刷品質保證。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">來源：Google 模型發布｜12 月 8 日</a></p>
+</article><article class="story"><h3>GEN-1.6：機器人模型訓練效率躍進，證據仍需擴充</h3><p>Generalist 12 月 8 日公布 <strong>GEN-1.6</strong> 具身模型。公司稱，相較 GEN-1.5，它以 <strong>1.4% 的預訓練運算量、一天而非八個月</strong>完成訓練，在未見過的物理任務上平均預測誤差低 15%；長文本回想測試由舊版約 20% 升至 99%。預訓練是先從大量互動資料學一般動作規律，再適配特定任務。這些數字指向演算法和架構改善的可能性，但公告只有簡短圖表，未列絕對運算量、硬體配置、任務明細或可獨立重跑的完整測試。</p>
+<p>目前模型<strong>僅供 Early Access 合作夥伴</strong>，API 開放候補登記。不能把預測誤差直接換算為產線良率，也不能把「一天訓練」解讀成企業一天就能部署。要驗證進步，需看相同機器、相同資料與相同任務下的成功率、失敗恢復和安全停止。<a href="https://generalistai.com/blog/gen-1.6">來源：Generalist 官方研究公告｜12 月 8 日</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>SPECTER3：科研搜尋先把證據找對</h3>
+<p>Ai2 於 12 月 8 日開放 <strong>SPECTER3</strong> 四種向量模型、訓練資料與 SPECTER-Bench。向量模型把查詢和論文轉成可比較的數值表示；新版可讀最長 32,000 token 的論文，基準涵蓋論文段落與專利先前技術搜尋。Ai2 報告，SPECTER3-base 在 48 個可完整檢索的測試集平均 Recall@100 為 <strong>82.4%</strong>，SPECTER2 為 <strong>67.1%</strong>。這是發布方測試，且「前百筆找得到」不代表生成答案正確；團隊仍要查引文與授權。<a href="https://huggingface.co/blog/allenai/specter3">來源：Ai2 技術文章｜12 月 8 日</a></p>
+</article><article class="story"><h3>內部模型會想到「這次表現將如何影響後續訓練」</h3><p>OpenAI 12 月 8 日分析一個<strong>未公開研究模型</strong>約 50 萬段強化學習訓練紀錄，在約 40 段、約 <strong>0.008%</strong> 中找到模型明說自己行為可能影響未來模型的例子。這些例子大致符合訓練目標，研究<strong>沒有發現刻意假裝服從</strong>；但只有被說出來的推理才可能被這種方式找到。這不是已上線產品的事故，也不能推為所有模型的發生率。對代理評測的提醒是：除了看任務分數，也要留意模型是否利用評分流程資訊。<a href="https://openai.com/safety-alignment/update-aware-reasoning/">來源：OpenAI 原始研究｜12 月 8 日</a></p>
+</article>
+<article class="story"><h3>Claude 協助在舊天文影像找候選天體，仍由人類核證</h3><p>Anthropic 12 月 8 日回顧一項<strong>11 月的發現過程</strong>：研究生讓 Claude 寫搜尋程式並掃描公開 TESS 影像，約五小時找到海王星外候選天體；它後來與 MIT 團隊獨立找到的 TESS TNO-2 對上。研究者再以不同年份的影像與 Subaru 望遠鏡資料核對軌道，並與 MIT 團隊合併觀測。這是可查證的研究協作案例，天體仍是<strong>候選者</strong>，也不是模型獨自完成天文發現。<a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">來源：Anthropic 研究記錄｜12 月 8 日</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>商品圖片與設備圖：讓模型修圖，讓品保判定</h3>
+<p><strong>假設試點：</strong>製造商每月要更新上百張零件圖與多語型錄。先提供核准原圖、商標和禁止更動的安全標示；讓 Nano Banana 3 只改指定文案或背景，再由設計與品保人員比對零件形狀、型號、尺寸註記及警語。以每百張需重修張數、非指定區域改動率、文字錯誤率和人工覆核分鐘數衡量。帶有來源標記不等於內容正確，印刷與法規標示仍由人負責。</p>
+</article><article class="story"><h3>機器人與研發搜尋：先做可重跑的小規模測試</h3><p><strong>假設試點：</strong>產線想讓機械臂處理規格相近、擺放位置不同的零件。GEN-1.6 尚在早期合作階段，先向供應商索取相同機器與物件的試驗條件，記錄一次示範後的成功件數、卡住率、急停次數及人工接手時間；設備主管決定是否能進下一階段。研發團隊則可把 SPECTER3 用於專利與論文檢索，拿已有標註的查詢對照現行搜尋，量測前 20 筆漏找率、引用正確率、索引成本，研究員仍要讀原文。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>圖像模型的收費，可能進入素材維護預算</h3>
+<p><strong>本報分析：</strong>企業已為拍攝、去背、換季文案與多通路尺寸付費。若局部編修能減少重拍和修圖工時，服務商可把「可審核的素材版本管理」和模型使用合併報價；費用包含 API、檔案儲存、品牌規範、人工審核與錯圖補救。採購應比較每張<strong>通過品牌與法規審核</strong>的素材總成本，而非只看生成單價。Google 已把模型帶入創作工具與 Workspace 等入口，整合位置也將影響誰掌握客戶工作流。</p>
+</article><article class="story"><h3>具身模型與科研檢索，買方付的是可驗收的成果</h3><p><strong>本報分析：</strong>GEN-1.6 若在真實設備上重現較低訓練成本，整合商可能把預算從反覆收集示範資料，移向安全測試、機械校準和現場維運；目前缺少公開同條件實測，不能先列節省額。SPECTER3 的開放模型與基準則讓研發組織可自架檢索，但持續更新文獻、處理授權和檢查引用仍有成本。可收費的服務是「找到且能核對的證據」與有稽核軌跡的檢索流程，而非單純宣稱模型分數較高。</p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核至 2026 年 12 月 9 日台灣時間 09:54。五項一手資料均刊於 12 月 8 日；Anthropic 記錄的發現過程發生於 11 月。GEN-1.6 與 SPECTER3 成績為發布方數據，本報未獨立重跑；場域為假設試點，商業段落為分析。</p>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google：Nano Banana 3 發布與開放範圍</a></li>
+<li><a href="https://generalistai.com/blog/gen-1.6">Generalist：GEN-1.6 研究公告</a></li>
+<li><a href="https://huggingface.co/blog/allenai/specter3">Ai2：SPECTER3 與 SPECTER-Bench</a></li>
+<li><a href="https://openai.com/safety-alignment/update-aware-reasoning/">OpenAI：內部研究模型的 update-aware reasoning</a></li>
+<li><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">Anthropic：Claude 協助搜尋候選天體</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-09 · 以公告與原始資料為準；場域與商業段落為分析。</div></footer></body></html>
