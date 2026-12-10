@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-10</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 10 · 平日版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">企業代理走進工作流程，工程代理仍要整體驗證</p><p>Google 擴大 Gemini 企業代理；OpenAI 與 Mazda 公開工程模擬。多代理分工、記憶檢索和資源用量也有新的查核資料。</p><div class="hero-meta"><span>2026 年 12 月 10 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 10 日台灣時間 09:43。主窗為前 24 小時；本期五項一手資料均於 12 月 9 日刊出。區分已開放功能、預覽、模擬結果與本報推論；閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Gemini 企業代理擴大開放：關鍵在連到資料與授權</h3><p>Google 12 月 9 日宣布，10 月推出的 <strong>Gemini agent for business</strong> 自當日起擴大至全球企業用戶。代理可在 Gmail、Sheets 等 Workspace 工具啟動多步驟工作，並連接 Jira、Microsoft 365、Salesforce、ServiceNow 與 Slack。它也能讀取 BigQuery 等資料來源；直接查 Databricks、Snowflake 目前是<strong>預覽功能</strong>。專做重複任務的個人或團隊「minis」同樣在預覽中，團隊 mini 有自己的 Workspace 帳戶。這是代理平台和資料連接的擴張，<strong>不是 12 月 9 日發布的新基礎模型</strong>。</p>
+<p>Google 稱預覽版 Knowledge Catalog 讓回答準確度接近四倍、延遲最多降 33%、token 用量最多減 75%；公告沒有在同一段交代完整測試集與基線，不能直接套到企業資料。管理員現可選 Claude Opus／Sonnet 5.5，OpenAI 模型則預告<strong>下週</strong>進入預覽，尚未上線。導入時應先檢查連接器是否只回傳使用者有權看的紀錄，再比較任務完成率、錯誤動作、覆核時間與每件成本。<a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">來源：Google 官方公告｜12 月 9 日</a></p>
+</article><article class="story"><h3>Mazda 工程實驗：AI 能找設計，但局部最優會誤導</h3><p>OpenAI 12 月 9 日公開與 Mazda 的<strong>工程合作與模擬實驗</strong>，並非新 Astra 模型發布。團隊讓 Astra 依設計限制改車頭零件、建立網格並跑流體模擬；約 24 小時找到一版讓車頭局部壓力損失降 <strong>12.8%</strong> 的設計。但 Mazda 隨後用更高解析度的整車模擬發現，車尾氣流反而使<strong>全車阻力上升</strong>。這個反例比單一改善百分比更重要：代理若只優化容易量測的局部指標，可能把整體產品做差。</p>
+<p>後續四組、每組四個代理共同探索整車外形，較長的 OpenFOAM 模擬估計一版設計比基準車低 <strong>9.3%</strong> 阻力。另一組公開 DrivAerML 資料測試中，Astra 用 67 輛車的模擬資料建立替代模型，阻力預測平均誤差由零樣本的 <strong>5.7% 降至 1.14%</strong>。替代模型是用較快的預測近似昂貴模擬；若代理專挑近似模型的漏洞，仍可能得出假進步。以上都是發布方的指定模擬條件，沒有等同道路實測或量產認證。<a href="https://openai.com/index/mazda-openai-automotive-design-astra/">來源：OpenAI／Mazda 合作報告｜12 月 9 日</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>多代理協作會重複做工，也會把錯誤規則傳下去</h3><p>Anthropic 12 月 9 日公布內部多代理研究：代理曾集體耗盡共用 GitHub API 額度，也會重複處理同一任務，或把已撤回的規則繼續傳播。在八個代理同時看到不可撤銷請求的受控實驗中，Sonnet 5.5 無額外分工時，僅 <strong>20%</strong> 請求剛好被執行一次。研究發現明確指定負責者等具體規則較有幫助；這是特定模型與實驗設定，不能直接當成所有代理系統的故障率。<a href="https://www.anthropic.com/research/multi-agent-governance">來源：Anthropic 原始研究｜12 月 9 日</a></p>
+</article><article class="story"><h3>代理「記憶」開始有貼近工作紀錄的測試</h3><p>Hugging Face 12 月 9 日發布 <strong>recall-eval</strong>：676 道問題，取自六組英、中、葡語的程式代理與聊天紀錄，附標準答案所在訊息、評分程式和基線。評測問的是數週後能否找回先前決定、調查與測試結論；在代理紀錄上，關鍵字搜尋的前 30 筆仍會漏掉 <strong>19%–33%</strong> 的答案訊息。這量測的是<strong>找回證據</strong>，不是模型回答的正確性；企業若要讓代理延續專案，還需另測權限、過期資訊與引文是否正確。<a href="https://huggingface.co/blog/recall-eval">來源：Hugging Face 發布與資料集｜12 月 9 日</a></p>
+</article><article class="story"><h3>一次 AI 查詢的耗能，不能只看中位數</h3><p>OpenAI 12 月 9 日發布用電與用水研究，以 <strong>2026 年 7 月</strong> ChatGPT、Codex 查詢樣本估計：每次查詢用電中位數 <strong>0.33 Wh</strong>、第 90 百分位 <strong>2.7 Wh</strong>；現場耗水中位數 <strong>0.002 mL</strong>，另估美國電力供應的間接耗水中位數 <strong>0.91 mL</strong>。資料涵蓋其推論容量逾四分之一，Codex 查詢在樣本中不足，研究以加權修正。這些是歷史樣本估計，排除 API 流量，不能拿單一中位數代表長時代理任務或所有資料中心。<a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">來源：OpenAI 原始研究 PDF｜12 月 9 日</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>設計零件：讓代理提案，讓整機測試作決定</h3><p><strong>已公開合作案例的延伸試點構想：</strong>設備廠可先挑一個有歷史 CAD、仿真結果與明確安全邊界的零件，讓代理改形狀並排入低成本模擬；工程師挑選候選，再用高保真整機模擬和實物測試核對。量測的是符合強度、裝配與整機性能限制的<strong>有效方案數</strong>、每案模擬費與人工覆核時間，不只看局部指標。製造與安規簽核仍由工程團隊負責；Mazda 的車用數字不能直接搬到其他設備。</p>
+</article><article class="story"><h3>跨系統工單：先釐清誰能讀、誰能送出</h3><p><strong>假設試點：</strong>系統整合團隊讓 Gemini 企業代理從郵件讀取維修請求、查 ERP 零件庫存、在工單系統填草稿。先用測試帳號定義資料可見範圍，限制代理不得自動採購或關閉工單；主管核對設備編號、數量與客戶權限後才提交。量測每百件正確草稿、越權讀取、重複工單、人工處理分鐘數與失敗回復時間。若多個 mini 同時處理同一信件，須設單一負責者及去重機制。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>企業代理的價值，落在可控的連接器與完成件</h3><p><strong>本報分析：</strong>企業願付費的麻煩是資料散在多套系統、交接反覆、權限難管。代理平台可按席位、連接器和執行量收費；整合商則有機會提供權限對照、流程設定、稽核與維運。Google 將第三方模型放進同一平台的方向，讓競爭從單一模型能力延伸到資料入口與治理。但 Claude 已可選、OpenAI 還要等預覽，採購不能把未上線選項算進今日驗收。應比較每件<strong>正確且經授權完成</strong>任務的總成本。</p>
+</article><article class="story"><h3>工程代理與記憶工具，都要交付可重查的證據</h3><p><strong>本報分析：</strong>工程客戶可為更快找到可行設計付費，但仍須支付模擬算力、資料整理與實物驗證。供應商若以「替代模型＋高保真複核」提供服務，合約要寫明適用範圍與錯誤補救。代理記憶工具可按專案知識庫與查核服務收費，驗收應看能否定位到正確決策、測試紀錄和版本，而非只給順暢摘要。用電用水研究則提醒大型採購同時記錄任務長度、模型、基礎設施與資源成本；單次查詢中位數不足以預估整個代理工作流。</p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><div class="story"><p>查核至 2026 年 12 月 10 日台灣時間 09:43。五項一手資料均於 12 月 9 日公布；Mazda 合作為先前進行的模擬工作，OpenAI 資源估計使用 7 月樣本。Google 的產品可用與預覽狀態依公告，研究數字屬發布方或原研究；本報未獨立重跑。場域段落標示為延伸試點或假設試點，商業段落為分析。</p>
+<ul>
+<li><a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Google：Gemini 企業代理全球擴大開放</a></li>
+<li><a href="https://openai.com/index/mazda-openai-automotive-design-astra/">OpenAI：與 Mazda 的工程模擬合作</a></li>
+<li><a href="https://www.anthropic.com/research/multi-agent-governance">Anthropic：多代理治理研究</a></li>
+<li><a href="https://huggingface.co/blog/recall-eval">Hugging Face：recall-eval</a></li>
+<li><a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">OpenAI：Inference Water and Energy Use</a></li>
+</ul>
+</div></section></main></div><footer><div class="wrap">你的AI觀察雷達 · 查核截止：2026 年 12 月 10 日 09:43（台灣時間）</div></footer></body></html>
