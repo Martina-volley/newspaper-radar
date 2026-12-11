@@ -1,0 +1,110 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-11</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 11 · 平日版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">科學代理開始碰實驗資料，語音模型走向裝置端</p><p>OpenAI 公開冷凍電顯任務評測；Tether 釋出多語離線辨識模型。研究情境、評測透明度與語音授權也有新訊號。</p><div class="hero-meta"><span>2026 年 12 月 11 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 11 日台灣時間 09:50。以過去 24 小時的一手發布為主；本期沒有新的通用基礎模型。研究成績屬發布方或原研究，場域與商業延伸另標示。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>GPT-6.2 Astra 做冷凍電顯分析：新的是任務評測，不是模型版本</h3><p>OpenAI 12 月 10 日與 Ligo Biosciences 發布 <strong>CryoAnalysisBench</strong>，以 100 項冷凍電子顯微鏡任務檢驗已推出的 GPT-6.2 Astra。冷凍電顯先拍下大量帶雜訊的分子影像，再從不同角度重建三維密度圖，最後把原子模型放進圖中；資料處理通常要科學家反覆判斷。任務包括 50 項密度圖重建、30 項原子模型建立、10 項完整流程與 10 項局部解析度改善。代理在隔離環境執行，可使用科學計算函式庫；有些實驗刻意不提供 RELION、Coot 等專用軟體，讓它自行寫程式處理影像。<a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/">來源：OpenAI／Ligo 研究｜12 月 10 日</a></p>
+<p>OpenAI 報告，Astra 在三種標準樣本的密度圖解析度距已存檔結果不到 <strong>0.1 Å</strong>；超過 80% 的受測複合體，其蛋白主鏈與既有結構接近。它有時數小時便完成分析，但早期粒子篩選或對稱性選錯，錯誤會一路傳到最後。發布方也承認，目前接近專家水準的主要是<strong>較容易的結構</strong>。這是指定資料與評分條件下的能力測試，尚不能推成新藥發現速度、實驗成功率或臨床成果。值得追的是：科學代理能否在中途發現自己選錯資料，重做而非只交出看似完整的模型。</p>
+</article><article class="story"><h3>TranscribePsy2：較小的開放語音模型，評測仍在送榜中</h3><p>Tether AI Research 12 月 10 日釋出 <strong>TranscribePsy2</strong> 兩款語音辨識模型：0.6B 版支援 25 種歐洲語言，254M 版支援其中八種。0.6B 版以 NVIDIA Parakeet 模型微調，提供 NeMo 權重及手機／電腦可用的 GGUF 版本；4-bit 檔約 <strong>411 MiB</strong>。團隊依 Open ASR Leaderboard 流程自行測試，稱相較原 Parakeet，英語字錯率降低 <strong>19%</strong>、多語測試降低 <strong>17%</strong>。比較基於截至 12 月 2 日的榜單資料，<strong>正式送榜仍在進行</strong>，技術報告也尚未公布。<a href="https://huggingface.co/blog/qvac/transcribepsy2">來源：Tether 技術發布｜12 月 10 日</a> · <a href="https://huggingface.co/qvac/TranscribePsy2-0.6B">模型卡與限制</a></p>
+<p>它處理<strong>整段錄音</strong>，目前不是即時串流；「清稿」模式會刪改口頭贅詞，逐字存證時應關閉。支援清單沒有中文。企業測試需另備口音、噪音、設備代號與人工逐字稿，量測字錯率、漏掉關鍵數字的比例、延遲及本機運算成本；不能只憑公開榜單替現場簽收。</p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>Anthropic 用情境模型推演 AI 能力加速，尚非時間表</h3><p>Anthropic 研究團隊 12 月 10 日發布模型，將研究人力、算力、AI 自動化、點子變難及「最難自動化的研究環節」放進同一框架。不同假設下，能力成長路徑差異很大。作者指出量測指標與模型都有不確定性，推演結果<strong>不是已觀測到的未來</strong>，也不能直接換算為企業生產力或科學實驗速度。採購與研發規劃可準備多種能力進展情境，不宜把單一遠期數字寫成上線日期。<a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">來源：Anthropic 原研究｜12 月 10 日</a></p>
+</article><article class="story"><h3>歐盟 AI 操縱風險評測，開始公開可重查的執行紀錄</h3><p>Hugging Face 與評測合作團隊 12 月 10 日整理歐盟 AI Office 委託研究的初批資料：研究涉及 <strong>19</strong> 組基準，目前其中 <strong>16</strong> 組的設定與執行紀錄可在 Evaluation Cards 檢視。可追查選了哪些題目、跑幾次、用什麼模擬使用者與裁判，避免只比較一個總分。測試主要用 GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flash 的開發者 API，常用最少系統提示，<strong>不能代表各家完整消費產品</strong>。<a href="https://huggingface.co/blog/evaleval-eu-ai-office">來源：Hugging Face／評測團隊｜12 月 10 日</a> · <a href="https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models">歐盟原報告</a></p>
+</article><article class="story"><h3>Phonon 語音合成擴至 15 語；開放下載不等於可商用</h3><p>Gradium 團隊 12 月 10 日為裝置端 <strong>Phonon</strong> 增加日語、韓語等十種語言，總數達 15 種；各語言模型約 40M 參數。團隊稱盲測聽眾較偏好新模型，裝置端也可離線發聲。但本次新權重採 <strong>CC BY-NC 4.0</strong>，企業商業產品不能僅因權重可下載就直接使用；而且沒有中文模型。<a href="https://huggingface.co/blog/phonon-15-languages">來源：Phonon 團隊發布｜12 月 10 日</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>結構生物學實驗室：讓代理先處理影像，專家判斷結構</h3><p><strong>假設試點：</strong>藥物研發團隊累積多批冷凍電顯影像，分析人員花大量時間挑粒子與校正。可先取已完成、可重跑的樣本，讓 Astra 類代理生成密度圖與處理紀錄；專家逐步核對粒子篩選、解析度、幾何與異常區域，再決定是否重拍或做後續實驗。比較每批可接受結構、人工複核時間、GPU 費用及錯誤回退率。新靶點仍須實驗確認，模型不能替代科學簽核。</p>
+</article><article class="story"><h3>海外維修錄音：先離線轉文字，再由員工確認料號</h3><p><strong>假設試點：</strong>設備商在歐洲的維修人員需整理現場語音筆記，網路不穩又含客戶資訊。可在筆電用 TranscribePsy2 先轉寫完整錄音，將設備序號、零件代碼與故障描述標出，交由技師核對後才入工單。測真實口音、機械噪音、數字錯漏、離線處理時間及資料留存；中文與即時通話不在這款模型的現行適用範圍。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>科學代理的付款單位，是經確認的結構結果</h3><p><strong>本報分析：</strong>冷凍電顯資料的瓶頸包含整理、運算與專家覆核。工具商可賣分析流程、追溯紀錄、算力調度與驗證服務，按通過品質檢查的資料批次計價；若只按代理執行次數計費，錯誤重跑與專家補救會被藏起來。導入前須約定原始資料可否外送、重建失敗由誰處理、結果可否重現。OpenAI 的基準進步提供試點理由，還不是採購效益證明。</p>
+</article><article class="story"><h3>裝置端語音的價值，取決於語言覆蓋與權利邊界</h3><p><strong>本報分析：</strong>離線轉寫可減少音檔傳輸，適合網路不穩或需要保留現場資料的客戶；收入可能來自設備部署、詞彙校正、人工覆核與維運。語音合成可延伸到多語設備提示，但 Phonon 新權重限制非商業使用，若要售予客戶須先處理授權。採購應分開驗證辨識與發聲模型，計入每種語言的測試、更新和誤聽造成的返工成本。</p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><div class="story"><p>查核至 2026 年 12 月 11 日台灣時間 09:50。OpenAI、Tether、Anthropic、Hugging Face 與 Phonon 資料均標示 12 月 10 日發布；歐盟原研究公布於 12 月 9 日，作為背景及核對。成績為發布方或研究團隊資料，未經本報重測；場域及商業段落均為假設或分析。</p>
+<ul>
+<li><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/">OpenAI／Ligo：CryoAnalysisBench</a></li>
+<li><a href="https://huggingface.co/blog/qvac/transcribepsy2">Tether：TranscribePsy2 發布</a></li>
+<li><a href="https://huggingface.co/qvac/TranscribePsy2-0.6B">Tether：TranscribePsy2 模型卡</a></li>
+<li><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Anthropic：AI 能力加速情境研究</a></li>
+<li><a href="https://huggingface.co/blog/evaleval-eu-ai-office">Hugging Face：歐盟評測執行紀錄</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models">歐盟執委會：AI 操縱風險評測報告</a></li>
+<li><a href="https://huggingface.co/blog/phonon-15-languages">Gradium：Phonon 15 語言發布</a></li>
+</ul>
+</div></section></main></div><footer><div class="wrap">你的AI觀察雷達 · 查核截止：2026 年 12 月 11 日 09:50（台灣時間）</div></footer></body></html>
