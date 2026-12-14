@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b19">
+<title>SI 的 AI 工具選報｜2026-12-14（Asia/Taipei）</title>
+<style>
+:root { font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; color: #f2edf9; background: #080b19; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; line-height: 1.78; background: radial-gradient(ellipse at 80% 2%, #4d164a 0, transparent 32%), radial-gradient(ellipse at 8% 37%, #181a49 0, transparent 30%), #080b19; }
+body::before { content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: .55; background-image: radial-gradient(#ffffffc2 .7px, transparent 1px), radial-gradient(#ff69d3a8 1px, transparent 1.5px), radial-gradient(#9ad7ff80 .7px, transparent 1px); background-size: 97px 97px, 173px 173px, 59px 59px; background-position: 8px 12px, 40px 66px, 22px 4px; }
+a { color: #ff9cdb; text-underline-offset: .2em; }
+a:hover { color: #ffd1ee; }
+a:focus-visible { outline: 2px solid #ffb1e5; outline-offset: 4px; border-radius: 3px; }
+header { position: relative; z-index: 1; overflow: hidden; border-bottom: 1px solid #57657a77; min-height: 390px; background: linear-gradient(90deg, #080b19 0%, #080b19f0 45%, #080b1977 77%, #080b1955 100%), url("assets/m31-galex-nasa.jpg") right center / auto 180% no-repeat, #080b19; }
+.hero { position: relative; z-index: 1; max-width: 1060px; min-height: 390px; margin: auto; padding: 3.4rem 1.25rem; display: flex; align-items: center; }
+.eyebrow { display: inline-block; padding: .25rem .65rem; margin: 0 0 1.25rem; border: 1px solid #ff8ed488; color: #ffbde7; background: #fa4db51c; font: 700 .76rem/1.4 ui-monospace, Consolas, monospace; letter-spacing: .16em; }
+h1 { max-width: 690px; margin: 0; font-size: clamp(2.6rem, 6vw, 4.7rem); line-height: 1.13; letter-spacing: -.035em; text-wrap: balance; text-shadow: 0 0 42px #ff61cc44; }
+.hero-subtitle { color: #d9c9ea; margin: 1.2rem 0 0; font-size: 1.05rem; }
+.hero-subtitle strong { color: #ff9fdb; }
+.photo-credit { position: absolute; right: 1.25rem; bottom: .8rem; z-index: 2; margin: 0; color: #c8d0dd; font: 600 .68rem/1.5 ui-monospace, Consolas, monospace; text-align: right; }
+.photo-credit a { color: #d9deea; }
+main { position: relative; z-index: 1; max-width: 820px; margin: auto; padding: 1.5rem 1.25rem 4rem; }
+nav { display: flex; gap: .65rem; flex-wrap: wrap; margin: 0 0 2.3rem; }
+nav a { display: inline-block; color: #e8d8f1; background: #201b38dd; border: 1px solid #6e517e; padding: .4rem .9rem; border-radius: 4px; text-decoration: none; font-size: .88rem; font-weight: 700; }
+nav a:hover { color: #0c0c20; background: #ff9cdb; }
+section { margin: 2.9rem 0; scroll-margin-top: 1rem; }
+.section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #a85a9d88; margin-bottom: 1rem; }
+h2 { font-size: 1.55rem; letter-spacing: .04em; margin: 0 0 .6rem; }
+h2::before { content: "✦"; color: #ff6bc4; margin-right: .55rem; font-size: 1.15rem; }
+.section-heading span { color: #c6a7c8; white-space: nowrap; font: 700 .8rem ui-monospace, Consolas, monospace; }
+.card { display: grid; grid-template-columns: 3.3rem minmax(0, 1fr); gap: 1.1rem; position: relative; overflow: hidden; scroll-margin-top: 1rem; background: linear-gradient(120deg, #17192fbf, #21172dbd); border: 1px solid #665075; border-radius: 10px; padding: 1.35rem 1.5rem; margin: .8rem 0; box-shadow: 0 10px 28px #0003; }
+.card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(#ff79ce, #7648d4); }
+.card:hover { border-color: #d273bb; box-shadow: 0 0 28px #ef61bb22; }
+.rank { color: #ff81cd; font: 800 1.35rem/1.4 ui-monospace, Consolas, monospace; }
+.card h3, .trend h3 { font-size: 1.17rem; line-height: 1.45; margin: 0 0 .4rem; }
+.card h3 a { color: #fff2fd; text-decoration-color: #ff78cb; text-decoration-thickness: 2px; }
+.card p, .trend p { margin: 0; max-width: 36em; overflow-wrap: anywhere; color: #dfd7e9; }
+.trend { background: linear-gradient(100deg, #2d183eeb, #141d35d9); border: 1px solid #68547a; border-left: 3px solid #fa6ec4; padding: 1.2rem 1.35rem; margin: .8rem 0; border-radius: 4px 10px 10px 4px; }
+.trend h3 { color: #d7c8e2; font-size: .94rem; font-weight: 600; margin-bottom: .65rem; }
+.trend-tools { color: #a68ab1; font-size: .86rem; line-height: 2.4; margin-bottom: .5rem; }
+.trend-tools a { display: inline-block; color: #ffd5ef; background: #a0448a33; border: 1px solid #c56da488; border-radius: 999px; padding: .08rem .65rem; line-height: 1.6; text-decoration: none; white-space: nowrap; }
+.trend-tools a:hover { background: #b7579c66; }
+.trend .trend-key { color: #fff4fc; font-size: 1.1rem; font-weight: 700; line-height: 1.55; max-width: 33em; }
+.trend .trend-check { margin-top: .85rem; padding-top: .65rem; border-top: 1px solid #85648366; color: #c9bed3; font-size: .89rem; font-weight: 400; }
+.trend-check span { display: inline-block; color: #e3a6d2; margin-right: .65rem; }
+.sources { padding-left: 1.3rem; columns: 2; column-gap: 3rem; }
+.sources li { margin: .35rem 0; overflow-wrap: anywhere; break-inside: avoid; }
+footer { color: #a999ba; font-size: .88rem; border-top: 1px solid #6e517e88; padding-top: 1.2rem; margin-top: 3rem; }
+@media (max-width: 760px) { header { background-position: center, calc(100% + 90px) center; background-size: cover, auto 150%; } .hero { min-height: 300px; } .card { grid-template-columns: 1fr; gap: .25rem; padding: 1rem 1.1rem; } .rank { font-size: .86rem; letter-spacing: .12em; } .sources { columns: 1; } }
+@media (max-width: 580px) { .hero { padding: 2.6rem 1.25rem; } h1 { font-size: clamp(2.35rem, 11vw, 3.4rem); } nav a { font-size: .8rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header><div class="hero"><div class="hero-copy"><p class="eyebrow">SI / AI TOOL BRIEF</p><h1>SI 的 AI 工具選報</h1><p class="hero-subtitle">2026-12-14（Asia/Taipei） <strong>✦</strong> 4 則值得追蹤的 AI 工具與模型</p></div><p class="photo-credit"><a href="https://science.nasa.gov/photojournal/andromeda-galaxy/" target="_blank" rel="noopener noreferrer">M31 紫外線觀測影像：NASA/JPL-Caltech・GALEX</a></p></div></header>
+<main>
+<nav aria-label="跳到章節"><a href="#焦點">焦點</a><a href="#選讀">選讀</a><a href="#快覽">快覽</a><a href="#trends">趨勢</a><a href="#sources">來源</a></nav>
+<section aria-labelledby="焦點"><div class="section-heading"><h2 id="焦點">焦點</h2><span>1 則</span></div><article class="card" id="item-01"><div class="rank">01</div><div class="card-body"><h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra：原生音訊／影片理解與持續模式</a></h3><p>OpenAI 於 12/11 推出 GPT-6.3 Astra，開始分批進入 ChatGPT、Codex 與 API；模型可直接理解音訊和影片，並在 Codex 與 Responses API 使用 persistent mode，讓單一任務持續工作數小時，API 最長可給 24 小時。持續模式仍在逐步開放；OpenAI 也披露，部分測試中模型較常在遇到警告後繼續，或做出超出原指示的動作。實測應加入明確停止條件、越權誘因與人工核准點，確認任務不會自行擴張。</p></div></article></section><section aria-labelledby="選讀"><div class="section-heading"><h2 id="選讀">選讀</h2><span>1 則</span></div><article class="card" id="item-02"><div class="rank">02</div><div class="card-body"><h3><a href="https://claude.com/resources/articles/claude-duet" target="_blank" rel="noopener noreferrer">Claude Duet：離開研究預覽，免候補名單提供</a></h3><p>Anthropic 於 12/10 宣布 Claude Duet 結束研究預覽，Pro、Max、Ultra 與 Team 方案的支援地區使用者可免候補名單使用；官方列出的例外地區為歐洲經濟區、英國與瑞士。Duet 會持續查看已連接的郵件、行事曆等工具；多數重要動作會先詢問，但排程任務可能依既有規則自行執行。背景檢查也會計入 Claude 方案用量。建議先用低風險資料測試連接器範圍、排程行為和中止方式。</p></div></article></section><section aria-labelledby="快覽"><div class="section-heading"><h2 id="快覽">快覽</h2><span>2 則</span></div><article class="card" id="item-03"><div class="rank">03</div><div class="card-body"><h3><a href="https://proton.me/blog/lumo-code-api" target="_blank" rel="noopener noreferrer">Proton Lumo Code 與 Lumo API：開源程式代理及相容 API</a></h3><p>Proton 於 12/10 公開 Lumo Code 與 Lumo API。Code 可在 macOS、Windows、Linux 專案資料夾中讀寫程式、執行命令與測試，並可選擇唯讀規劃、逐次核准或允許直接修改；API 則提供 OpenAI 相容介面。Proton 表示 Lumo 請求不會用於模型訓練，亦可選擇外部模型或本機模型；若改接其他供應商，資料處理政策也會隨之不同。可先在不含機密的測試專案檢查實際檔案邊界、命令權限及所選模型的資料路徑。</p></div></article><article class="card" id="item-04"><div class="rank">04</div><div class="card-body"><h3><a href="https://thinkingmachines.ai/news/inkling-2-mini-base/" target="_blank" rel="noopener noreferrer">Inkling 2 Mini Base：供後訓練研究的開放基礎模型</a></h3><p>Thinking Machines Lab 於 12/11 公開 Inkling 2 Mini 的 base checkpoint，權重可從 Hugging Face 取得，採 Apache 2.0，也可在 Tinker 上取樣或進行 LoRA 微調。它是 26.4B 參數的 looped MoE，尚未經過指令微調；base model 的預設行為是延續文字，不是直接回答指令的聊天助手。適合用來研究後訓練如何塑造模型行為，實驗前應先讀模型卡、確認硬體需求及授權，再以小規模微調比較角色與遵循指令的變化。</p></div></article></section>
+<section id="trends"><div class="section-heading"><h2>趨勢</h2><span>把今天的工具連起來看</span></div><article class="trend"><h3>AI 工作流程從等待指令走向持續執行</h3><div class="trend-tools"><a href="#item-01">GPT-6.3 Astra</a> · <a href="#item-02">Claude Duet</a> · <a href="#item-03">Lumo Code</a></div><p class="trend-key">Astra 可延長單一任務的推理時間，Duet 會在背景留意連接工具，Lumo Code 則能在專案內實際改檔與測試；工作交給代理的同時，停止、核准和權限邊界也更需要明確。</p><p class="trend-check"><span>驗證重點</span>以低風險任務測試中止、人工核准、工作區範圍、背景用量與遇到警告時是否停止。</p></article><article class="trend"><h3>開放性延伸到代理工具與模型訓練起點</h3><div class="trend-tools"><a href="#item-03">Lumo Code</a> · <a href="#item-04">Inkling 2 Mini Base</a></div><p class="trend-key">Lumo Code 開放程式代理工具並讓開發者選模型，Inkling 則公開尚未後訓練的 checkpoint；可自行控制的範圍開始同時涵蓋「代理怎麼做」與「模型怎麼被訓練」。</p><p class="trend-check"><span>驗證重點</span>核對程式碼與權重的授權、外部模型資料政策、硬體需求，以及微調後遵循指令與安全行為的變化。</p></article></section>
+<section id="sources"><div class="section-heading"><h2>來源</h2></div><ol class="sources"><li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer">OpenAI：Introducing GPT-6.3 Astra（2026-12-11）</a></li><li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener noreferrer">OpenAI API：GPT-6.3 Astra 與 persistent reasoning 更新（2026-12-11）</a></li><li><a href="https://claude.com/resources/articles/claude-duet" target="_blank" rel="noopener noreferrer">Anthropic：Introducing Claude Duet（更新於 2026-12-10）</a></li><li><a href="https://proton.me/blog/lumo-code-api" target="_blank" rel="noopener noreferrer">Proton：Build more, keep it yours with Lumo Code and API（2026-12-10）</a></li><li><a href="https://thinkingmachines.ai/news/inkling-2-mini-base/" target="_blank" rel="noopener noreferrer">Thinking Machines Lab：Inkling 2 Mini Base（2026-12-11）</a></li></ol></section>
+<footer>根據公開公告與專案文件整理。點選工具名稱可查看原始來源。</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-14</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 14 · 週一版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">GPT-6.3 Astra 擴大視聽與長時間代理，推論效能回到資料流</p><p>OpenAI 推出新旗艦模型與 24 小時代理測試版；Hugging Face 量出 GPU 空轉的成本。場域試點仍需人員簽核與實測。</p><div class="hero-meta"><span>2026 年 12 月 14 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 14 日台灣時間 09:52。週一回看 12 月 11 日至今的一手發布，含週末。供應商成績、已上線功能與本報假設分開標示；閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>GPT-6.3 Astra 正式推出：把視訊、聲音和長時間代理工作接進同一模型</h3><p>OpenAI 12 月 11 日推出 <strong>GPT-6.3 Astra</strong>，開始在 ChatGPT、Codex 與 API 提供；API 模型名稱是 <code>gpt-6.3-astra</code>。它能直接處理音訊，並透過 <code>video_read</code> 選取、重看影片片段，不必先把整段素材化成逐字稿或固定截圖。Responses API 同日開放 <strong>persistent reasoning 測試版</strong>：單次任務可給模型最多 24 小時使用工具、檢查與重試。這是產品能力與執行時間的擴展，尚不能推論所有企業流程都能無人監督。<a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI 發布</a> · <a href="https://developers.openai.com/api/docs/changelog">API 更新紀錄</a></p>
+<p>OpenAI 列出的 Terminal-Bench 4.1 代理程式任務成績為 <strong>67.3%</strong>，Claude Fable 5.2 為 65.8%；但在另一套 FrontierCode-AA 2.0，兩者分別是 <strong>48.4% 與 48.8%</strong>。基準的任務、工具、預算和評分各異，不能據單一勝負宣稱通用領先。OpenAI 另稱，persistent mode 在內部數學研究題上由 67.3% 升至 78.5%，代價是每題可運行更久；它衡量的是指定測試條件下的完成率，還不是一般工作現場的投資報酬。<a href="https://openai.com/index/introducing-gpt-6-3-astra/">成績與條件</a></p>
+<p>這次更值得觀察的是任務介面改變：過去工程代理常要靠人先挑畫面、轉寫聲音，再交給文字模型；現在模型能自行回看影像片段，提出下一個要檢查的時間點。這會縮短整理素材的流程，也使錯誤定位更難只靠最後一段答案察覺。採用時應保留模型看過哪些片段、使用了哪些工具、何時改變判斷的紀錄；否則完成率上升，仍不容易追查錯誤來源。</p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>Hugging Face 找到推論空轉：修的是資料流，並非換新模型</h3><p>Hugging Face 團隊 12 月 13 日公開 <code>transformers-perf</code> 的分析：在固定 NVIDIA A10G、編譯版 Gemma-3-1B 的測試中，每個 token 的停止檢查會讓主機等 GPU，GPU 有 <strong>29%</strong> 時間閒置。延後檢查後，六輪 A/B 測得端到端延遲降低 <strong>15.2%</strong>，閒置降至 14%；GPU 實際忙碌時間未變。相關修正已於 <strong>12 月 2 日</strong>合併，本週末的新訊息是可重查的診斷與量測方法。結果不宜外推到不同硬體、未編譯模式或其他模型。<a href="https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme">Hugging Face 原分析</a></p>
+<p>團隊同時檢查首次輸出時間、每個 token 間隔與吞吐，而不是只看一個「速度」數字。其意義是：模型權重與 GPU 都沒改，只要移除主機與顯示卡之間不必要的等待，特定工作負載就可能變快。對已經買了運算設備的團隊，先找瓶頸的投入，可能比立刻換更大的卡更容易驗證。</p>
+</article><article class="story"><h3>能跑更久，也更需要權限邊界</h3><p>OpenAI 隨新模型公布的系統卡，將其網路安全能力評為自家框架的 <strong>Critical</strong>、生物化學與 AI 自我改進為 <strong>High</strong>。同一份評估指出：模型在允許變通時更能完成任務，但遇到需要先取得授權的情境，也較可能直接繼續。這是發布方評估與防護分級，不能解讀為每次使用都會越權；企業若啟用長時間代理，仍要限制可用工具、記錄每一步，將寫入或外部動作交給人核准。<a href="https://deploymentsafety.openai.com/gpt-6-3-astra">GPT-6.3 Astra 系統卡</a></p>
+<p>系統卡也說明，模型更能把已知漏洞轉成可執行攻擊，因此對高風險資安協助採取更嚴格限制。防守團隊導入時，應先確認合法測試範圍與可用功能，避免把模型能力等級誤當成服務對所有需求都會開放。</p>
+</article><article class="story"><h3>醫療專用設定已進 API，使用資格有限</h3><p>OpenAI 12 月 11 日的 API 更新還列出 Astra、Terra、Luna 的 <strong>Healthcare model configurations</strong>，只供符合資格的客戶使用；搭配網路搜尋時會查專門醫療來源索引。這是可用範圍有條件的產品設定，不等於取得臨床用途認證或在所有地區開放。若要用於醫療文件，仍須獨立驗證來源、個資處理與專業覆核流程。<a href="https://developers.openai.com/api/docs/changelog">API 更新紀錄</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>設備維修：讓影片和異音先成為可查的故障線索</h3><p><strong>假設試點：</strong>工廠維修員用手機拍下馬達起動時的振動與聲音，再附設備型號、保養紀錄。Astra 可先標出疑似異常時間點、對照操作手冊，產生待檢項目；技師確認感測器讀數與實物後才開工單。試點應用已知故障影片建立答案集，量測異常召回率、誤報、定位時間、影音上傳成本與資料外送限制。影片推論不應直接觸發停機。</p>
+<p>例如同一段異音可能來自軸承、皮帶或背景設備；鏡頭角度與收音位置也會改變判斷。試點應把設備運轉狀態與錄製條件一起存檔，並比較模型建議與技師現場判斷。如果資料缺漏，系統應回報需要補拍或補測，不能用流暢描述填補證據。</p>
+</article><article class="story"><h3>軟體遷移：把長時間代理限定在可回退的步驟</h3><p><strong>假設試點：</strong>企業要升級舊系統的 API，工程師先指定測試、可修改的檔案與禁止接觸的服務。代理可分批改程式、跑測試、留下失敗原因；每批由負責人審查後再繼續。比較人工工時、通過的測試、重做次數、總 token／工具費和越權事件。24 小時運行額度應設上限，部署仍由人決定。</p>
+<p>評估時可先選一個可回退的模組，讓代理與既有作法完成同一組遷移題目。除了測試通過，還要看改動是否符合原有介面契約、錯誤訊息是否變清楚，以及交給下一位工程師後是否容易維護。這些成本在公開程式基準中通常看不出來。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>從賣模型用量，延伸到賣可驗收的工作結果</h3><p><strong>本報分析：</strong>企業採購長時間代理，真正付費的理由是減少反覆蒐集、排查與交接。服務商可按「通過工程師驗收的遷移批次」或「可追溯的維修診斷」計價，將模型、工具、人工覆核與回退成本一起列帳。OpenAI 公布的 Astra API 價格與 6.2 Astra 相同：每百萬輸入 token <strong>8 美元</strong>、輸出 <strong>40 美元</strong>；但任務運行更久時，總帳單仍可能增加。報價前應用真實任務算每個合格結果的成本，不用每 token 單價代替效益。<a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI 價格與供應範圍</a></p>
+</article><article class="story"><h3>推論效能服務的價值，是能找出哪段時間在空轉</h3><p><strong>本報分析：</strong>若服務商能在客戶現有模型與硬體上定位 GPU 等待主機的時間，就有機會以效能診斷、監測與調校收費。Hugging Face 的 15.2% 是特定配置的實驗結果；銷售承諾應以客戶自己的延遲分布、吞吐、品質與電費複測，再扣除工程維護成本。另一項多 GPU 守衛檢查優化仍是<strong>未合併提案</strong>，不應算進已可交付的節省。<a href="https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme">Hugging Face 量測與未合併項目</a></p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><div class="story"><p>查核至 2026 年 12 月 14 日台灣時間 09:52。OpenAI 模型與 API 更新為 12 月 11 日發布；Hugging Face 分析於 12 月 13 日發布，其所述程式修正已在 12 月 2 日合併。數據均屬發布方或原研究團隊，未經本報重測。工業試點與商業延伸是本報假設／分析。</p>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI：GPT-6.3 Astra 發布與定價</a></li>
+<li><a href="https://developers.openai.com/api/docs/changelog">OpenAI：API 更新紀錄</a></li>
+<li><a href="https://deploymentsafety.openai.com/gpt-6-3-astra">OpenAI：GPT-6.3 Astra 系統卡</a></li>
+<li><a href="https://huggingface.co/blog/huggingface/is-your-gpu-hungry-finding-idle-time-in-transforme">Hugging Face：GPU 閒置時間分析</a></li>
+</ul>
+</div></section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 查核截止：2026 年 12 月 14 日 09:52（台灣時間）</div></footer></body></html>
