@@ -4,6 +4,7 @@
 
 | 期別 | 決策／入門版 | 工程技術版 |
 |---|---|---|
+| 2026-12-14 | [HTML](2026-12-14-ai-security-brief.html) | [HTML](2026-12-14-ai-security-engineering.html) |
 | 2026-12-10 | [HTML](2026-12-10-ai-security-brief.html) | [HTML](2026-12-10-ai-security-engineering.html) |
 | 2026-12-07 | [HTML](2026-12-07-ai-security-brief.html) | [HTML](2026-12-07-ai-security-engineering.html) |
 | 2026-12-03 | [HTML](2026-12-03-ai-security-brief.html) | [HTML](2026-12-03-ai-security-engineering.html) |

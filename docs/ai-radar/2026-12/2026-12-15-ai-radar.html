@@ -1,0 +1,112 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-15</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 15 · 平日版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">代理模型推進電腦操作，即時語音開始釋出權重</p><p>DeepSeek 更新長程代理能力，Fish Audio 釋出即時語音模型；桌面代理、天氣模型和可驗證推論也有新進展。</p><div class="hero-meta"><span>2026 年 12 月 15 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 15 日台灣時間 09:51。以過去 24 小時的一手發布為主。下列評測成績均保留發布方與測試條件；場域試點、商業延伸另行標示。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>DeepSeek V4.1 Flash 更新：代理能做更長的任務，但分數要看測法</h3><p>DeepSeek 12 月 14 日將 <strong>V4.1-Flash-1214</strong> 上線到網頁、App 和 API；既有 API 名稱 <code>deepseek-flash</code> 與價格不變。官方同時公布模型權重，模型卡標示 MIT 授權。新版著重平行工具呼叫與電腦操作：代理可在授權範圍內讀取畫面、操作軟體、完成多步驟工作。平行呼叫能減少等待工具回覆的輪次，但實際耗時仍取決於工具、網路與人員確認。<a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek 更新紀錄</a> · <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">模型卡</a></p>
+<p>DeepSeek 自報 Terminal-Bench 4.1 從前版 <strong>39.2 升至 61.1</strong>，SWE-sweep 從 4.9 升至 13.1；其程式代理評測使用 Claude Code 框架。OSWorld 2.1 的 <strong>83.3</strong> 僅測官方無網路的 82 題子集，不能和完整題庫或不同操作環境的分數直接比較。模型卡也承認仍落後部分頂尖封閉模型。這次的關鍵不是參數數量，而是同一成本入口能否用較少等待完成可核對的任務；企業仍需以自己的工作流程重測。<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek 模型卡與評測註記</a></p>
+</article><article class="story"><h3>Fish Audio 釋出 Realtime1-Mini：即時對話要同時聽懂與抓準發話時機</h3><p>Fish Audio 12 月 14 日公開 <strong>Realtime1-Mini</strong> 與轉接話輪的 <strong>ATD</strong> 權重。Thinker 結合串流音訊編碼器與混合專家模型，每次產生文字時啟用約 3B 參數；ATD 每 <strong>320 毫秒</strong>判斷來電者是否還在說、只是應聲，或已準備交出話輪。這使系統能在對話中決定何時答覆、何時讓人插話，少依賴「聽到靜音才結束」的粗略規則。自行部署仍需另外接串流語音合成；發布方的託管版另接自家 Live 3，兩者不是完全相同的測試對象。<a href="https://fish.audio/blog/fish-audio-realtime1-mini/">Fish Audio 技術發布</a></p>
+<p>Fish Audio 引用 12 月 11 日 Artificial Analysis 語音榜單，稱其<strong>託管語音代理</strong> S2S 指數為 <strong>84.9</strong>、23 組系統中排第五；同頁任務成功率為 <strong>82.6</strong>，低於表列部分競品。榜單涵蓋整套語音服務，不能當作單獨開放權重模型的成績。權重採 <strong>Fish Audio Community License v1.1</strong>，並非看到檔案可下載就能假設商用條款與一般開源授權相同。企業須核對授權、語言、口音與真實電話雜訊。<a href="https://fish.audio/blog/fish-audio-realtime1-mini/">發布與授權說明</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>Skydive 上線 Mac：桌面代理改用持續畫面串流</h3><p>OpenAI 12 月 14 日推出 <strong>Skydive</strong>，讓代理持續觀看桌面畫面並接受語音或文字指示，取代反覆截圖、等回覆再操作的循環。OpenAI 稱同模型在 OSWorld 2.1 的完成率相近，平均任務時間由約 <strong>11 分鐘縮至 2 分鐘</strong>；這是其評測結果，不代表每個現場軟體都有相同速度。目前只向指定地區的 macOS Pro 用戶及全球 Business Premium 用戶推出；<strong>Windows 尚未上線</strong>。傳送訊息或永久刪除檔案等動作會要求複核。<a href="https://openai.com/index/meet-skydive/">OpenAI：Skydive</a></p>
+</article><article class="story"><h3>天氣模型進入 Transformers：改變的是取得與微調門檻</h3><p>Hugging Face 12 月 14 日把 Google DeepMind <strong>WeatherNext 2</strong> 納入 Transformers，並提供轉換後的 PyTorch 權重與範例。它能產生多組可能預報，讓使用者觀察結果分散程度；示範中的 mini 版為 <strong>1° 解析度</strong>，可在單張 GPU 甚至 CPU 執行。WeatherNext 2 本身早已存在，本次新進展是常用開發框架支援與社群權重，不能寫成新模型首發；專業天氣服務仍需校驗當地資料與極端事件表現。<a href="https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers">Hugging Face 實作說明</a></p>
+<p>對農業、能源或物流團隊而言，多組預報能呈現「這次預測有多分歧」，方便決定是否提早備料或調班。不過預報分散程度不等於已校準的風險機率；要投入營運，還需與官方氣象資料、歷史觀測及既有預報逐期比較。</p>
+</article><article class="story"><h3>IBM 讓模型先寫檢查程式，再修不合規答案</h3><p>IBM Research 12 月 14 日展示 <strong>Programmatic Inference</strong>：先把要求轉成帶檢查條件的小程式，再由模型回答，若字數、表格欄位或內容條件未過，只重做失敗部分。以 Granite 4.1 的 3B、8B 版測七組指令遵循題，團隊報告平均分別增加 <strong>4.7、5.3 分</strong>。這是研究展示與指定基準結果；語意是否正確仍可能靠模型判斷，生成檢查程式也會增加運算及審核成本。<a href="https://huggingface.co/blog/ibm-research/programmatic-inference">IBM 原研究</a></p>
+<p>它特別適合欄位、數量、格式能寫成明確規則的交付物；遇到「判斷是否合理」之類開放問題，檢查器本身也可能犯錯。導入時應同時保留原始要求、檢查結果和重試紀錄，讓人知道答案是怎麼通過的。</p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>維修客服電話：先驗證「有沒有打斷人」</h3><p><strong>假設試點：</strong>設備商接到客戶報修，來電者會停頓找序號，旁邊也可能有人說話。可用 Realtime1-Mini 與 ATD 先做內部模擬，讓語音代理辨識故障敘述、查詢設備資料、整理待確認項目；涉及派工或更改保固狀態時交給客服核對。測量錯誤打斷率、等待過久比例、序號誤聽、整通電話完成率與轉人工次數，並保留不同口音和線路品質的樣本。若要自行部署，還須另外評估語音合成與授權成本。</p>
+</article><article class="story"><h3>工程變更單：讓代理草擬，讓規則與人員驗收</h3><p><strong>假設試點：</strong>製造廠把設備變更紀錄分散在表格、維修系統與文件。代理可在唯讀資料上收集影響範圍、草擬變更單，再用程式檢查欄位、料號與必填附件；工程師確認風險後才寫入系統。試點應量測漏欄、錯料號、人工複核時間、修改回退率和每件完整變更單的成本。DeepSeek 的電腦操作能力與 IBM 的自動檢查提供技術選項，但這裡沒有已部署成效。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>即時語音服務，付款理由是「少轉人工又少誤會」</h3><p><strong>本報分析：</strong>客戶不會只為模型聽得快付費；報修電話若能準確記下型號、容許停頓又能在必要時接人，才可能減少重打與重工。供應商可按合格完成通話、席位或處理量收費，但必須把通話分鐘、推論硬體、語音合成、授權及人工接手都算進單件成本。Fish Audio 公布的榜單是試點線索，收入模型仍須由實際通話驗證。</p>
+</article><article class="story"><h3>桌面代理與驗證層，可能分成兩筆預算</h3><p><strong>本報分析：</strong>Skydive 和 DeepSeek 都往「看畫面、動手操作」推進，企業仍要有人界定能讀哪些資料、能改哪些系統。可延伸的服務一端是代理執行，另一端是授權、動作紀錄、可回退設計與驗收規則。IBM 的做法提醒買方：格式與流程錯誤可以寫成檢查條件，事實判斷則需要來源或專家。採購時應比較每項<strong>通過驗收的成果</strong>所需時間與全部費用，而非只看模型單價或操作速度。</p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><div class="story"><p>查核至 2026 年 12 月 15 日台灣時間 09:51。DeepSeek、Fish Audio、OpenAI、Hugging Face、IBM 均於 12 月 14 日發布上述更新；Fish Audio 榜單引用 12 月 11 日資料。成績為發布方或研究團隊資料，本報未重測；場域及商業段落為假設與分析。</p>
+<ul>
+<li><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek：V4.1 Flash 1214 更新紀錄</a></li>
+<li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek：模型卡與評測條件</a></li>
+<li><a href="https://fish.audio/blog/fish-audio-realtime1-mini/">Fish Audio：Realtime1-Mini 技術與授權</a></li>
+<li><a href="https://openai.com/index/meet-skydive/">OpenAI：Skydive 發布</a></li>
+<li><a href="https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers">Hugging Face：WeatherNext 2 進入 Transformers</a></li>
+<li><a href="https://huggingface.co/blog/ibm-research/programmatic-inference">IBM Research：Programmatic Inference</a></li>
+</ul>
+</div></section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 查核截止：2026 年 12 月 15 日 09:51（台灣時間）</div></footer></body></html>
