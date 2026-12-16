@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-16</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 16 · 平日版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">表格模型開始讀懂業務規則，小型語音權重下探 11.5 MB</p><p>NVIDIA 把表格與文字規則結合；Gradium 推出更小的離線語音模型。IBM 和 Google 也公布可追查的研究進展。</p><div class="hero-meta"><span>2026 年 12 月 16 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 16 日台灣時間 09:46。以過去 24 小時的一手發布為主。評測為發布方或研究團隊結果，未經本報重測；試點與商業推論另行標示。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>NVIDIA 把表格接進語言模型：文字規則與數據一起參與預測</h3><p>NVIDIA 與 Kumo Labs 12 月 15 日介紹並開放 <strong>Kumo-Labs Tabular Language Predictor（TLP）</strong> 權重。它讓 Kumo Tabular 先讀有標籤的表格，再以小型投影器把表格表示交給 Nemotron 3 Nano；使用者同時提供欄位說明與判斷規則，模型輸出各類別機率。這種設計避免把每一列硬轉成文字，節省語言模型的上下文。它目前只做<strong>最多十類的分類</strong>，不是任意表格問答或數值預測；欄位敘述品質也會影響結果。權重採 OpenMDW-1.1，商用前仍需逐條核對條款。<a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">NVIDIA 技術說明</a> · <a href="https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor">模型卡</a></p>
+<p>團隊在 31 個分類資料集測試，稱只有兩筆有標籤樣本時，原本的表格模型需要 64 至 256 筆才達到相近表現；最高報告的 AUROC 增幅為相對表格模型 <strong>22%</strong>。測試的文字描述先在保留的驗證集調整，且主要結果要求每一類至少有一個範例。因而這些數字不能外推到稀有類別、規則寫錯或資料定義常變的現場。文字規則還可能過時，若某條品管規則變更，應留下版本與生效日，避免模型把舊判準當成現行政策。值得驗證的是，明確寫出的業務規則能否在少量資料下補足統計訊號，而非單看排行榜。<a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">評測與限制</a></p>
+</article><article class="story"><h3>Phonon 縮到 11.5 MB：端側語音更容易試，授權仍是門檻</h3><p>Gradium 12 月 15 日新釋出三款<strong>英語</strong>文字轉語音模型：Phonon 4.5M、6.8M、13M；量化下載分別約 <strong>11.5、14.6、22.1 MB</strong>，尺寸已含語音解碼器。4.5M 內建九種聲音，另兩款可使用由 Gradium Studio 製作的聲音。縮小方式包括蒸餾主網路，以及把解碼器從 10.3M 減至 2.7M 參數。這與上週既有 Phonon 的語言擴充不同，這次變化是<strong>模型尺寸與端側部署條件</strong>。<a href="https://huggingface.co/blog/phonon-small">Gradium 發布</a></p>
+<p>發布方在指定英文難句上報告，13M 的字錯率為 <strong>1.83%</strong>，十月版 31M 為 2.08%；盲聽比較則有 89／152 次偏好新款。裝置速度只涵蓋其選定硬體及測法，尚不能代表各款工業終端。三款權重標示 <strong>CC BY-NC 4.0</strong>，可供研究及非商業用途；商用語音服務不能直接以這批權重上線。中文語音也未在本次支援範圍。<a href="https://huggingface.co/blog/phonon-small">評測、裝置表與授權</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>IBM 找出表格模型的盲點：缺值本身可能有意義</h3><p>IBM Research 12 月 15 日說明 <strong>RAD-TFM</strong>：在合成表格中尋找模型相對其他方法特別容易失手、又與真實資料相近的任務，再用這些題目持續訓練。團隊以「低於檢測門檻才不回報數值」為例，指出缺值並非總是隨機遺漏。對 NVIDIA 的 <strong>Kumo Tabular</strong> 所做後續實驗，在特定合成缺值情境中，優於參照模型的比例由 <strong>12% 升至 92%</strong>；這不是今天 TLP 的成績，也不是所有真實表格的提升。16 個自然有缺值的真實資料集，平均增益較小。<a href="https://huggingface.co/blog/ibm-research/rad-tfm">IBM 原研究</a></p>
+</article><article class="story"><h3>Google 科學代理公布實驗與程式合併紀錄</h3><p>Google DeepMind 12 月 15 日分享 Gemini 4 在 Antigravity 的科學案例。蛋白結構題中，團隊稱在 <strong>15 個 CASP17 目標</strong>上，搭配 AlphaFold 3 的平均 TM-score 由 0.66 升至 0.84；酵素設計則報告逾 800 個候選的濕實驗。另有 <strong>63 個</strong>加速科學模擬軟體的程式提交，已在八個套件家族合併。這些是研究案例與指定資料的結果，不能推成 Gemini 4 今天新發模型，更不能把細菌 Rubisco 的早期結果寫成農作物增產。研究者免費試用計畫已有逾一萬人加入，後續申請仍需等候。<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/">Google 原公告</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>品質檢驗：用文字補上表格看不到的製程知識</h3><p><strong>假設試點：</strong>電子零件廠的新產線只有少量已判定的不良品，表格有溫度、批次與設備號。工程師可把「換料後的首批需另外檢查」寫進欄位與任務說明，讓 TLP 產出待複查類別機率；品質人員仍以量測與實物決定放行。先固定資料定義與每類樣本，對照既有規則及表格模型，量測漏判、誤報、校準程度和每批人工複核時間。若某類完全沒有樣本，應另做壓力測試，不能拿發布方的主評測替代。</p>
+</article><article class="story"><h3>儀器缺值與現場語音：先辨認資料產生方式</h3><p><strong>假設試點：</strong>化驗室某欄空白，是「未測」、低於檢測門檻，還是感測器故障？三者對預測意義不同。先保留缺值原因與採樣門檻，測試 IBM 所指出的失效模式，再決定是否用合成資料調整模型；由領域專家複核每個異常批次。另一個獨立的小型試點，可用 Phonon 在無網路測試機讀出<strong>英文</strong>操作提醒，量測聽清關鍵數字的比例、首次發聲延遲與硬體耗電。正式商用前須解決授權、語言與現場噪音問題。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>表格預測服務，價值可能落在「規則可維護」</h3><p><strong>本報分析：</strong>製造與金融客戶常有資料量少、欄位定義變動的預測題。供應商若提供欄位辭典、規則版本、缺值原因追溯與模型比較，可能按受控資料表或通過驗收的預測流程收費。成本不只推論，還包括標註、規則審核、漂移監測與人工覆核。NVIDIA 展示的是少樣本潛力，IBM 展示的是特定盲點可被找出；能否收費應看客戶自己的錯判成本與維護工時，而非直接套用研究增幅。</p>
+</article><article class="story"><h3>端側語音與科學代理，付費邊界取決於可驗收成果</h3><p><strong>本報分析：</strong>離線設備若要語音提示，買方在意的是低延遲、裝置成本與授權清楚；Gradium 目前的非商業權重適合技術評估，不能視為現成商用授權。若裝置部署在沒有網路的廠區，還須計入更新模型與回收故障紀錄的維護成本。科學軟體團隊則可能為可重現的模擬加速、程式回歸測試與實驗紀錄付費。Google 的案例已有上游合併與濕實驗線索，但每個實驗室仍需用自己的工作負載、可追溯紀錄及研究者審核來驗收，才能把節省的算力或時間換算成實際價值。</p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核至 2026 年 12 月 16 日台灣時間 09:46。NVIDIA、Gradium、IBM 與 Google 相關文章均於 12 月 15 日發布；Google 的部分實驗與試用計畫早於公告，本文只將當日新公布的案例視為新消息。上述數字均為發布方或原研究自報，本報未重測。場域與商業段落為假設及分析。</p>
+<ul>
+<li><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">NVIDIA：Kumo-Labs TLP 技術發布</a></li>
+<li><a href="https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor">NVIDIA：Kumo-Labs TLP 模型卡</a></li>
+<li><a href="https://huggingface.co/blog/phonon-small">Gradium：Phonon 小型語音模型</a></li>
+<li><a href="https://huggingface.co/blog/ibm-research/rad-tfm">IBM Research：RAD-TFM</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/">Google DeepMind：Gemini 4 科學案例</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 查核截止：2026 年 12 月 16 日 09:46（台灣時間）</div></footer></body></html>
