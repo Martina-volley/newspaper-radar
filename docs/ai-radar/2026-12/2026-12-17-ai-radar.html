@@ -1,0 +1,109 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-17</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 17 · 平日版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">決策模型直接給分，分詞器更新推進文字處理</p><p>Google 推出 Gemini Decision 2；Hugging Face 發布 Tokenizers 1.0。推薦模型蒸餾、資料檢查與開放模型安全也有新進展。</p><div class="hero-meta"><span>2026 年 12 月 17 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 17 日台灣時間 09:42。主窗為過去 24 小時；Gemini Decision 2 為 12 月 15 日發布，回看 72 小時補入。數字與比較均按原發布條件解讀；場域和商業延伸另行標示。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Gemini Decision 2：讓模型直接回答「該選哪一類」</h3><p>Google 12 月 15 日推出 <strong>Gemini Decision 2</strong>。它接收文字、圖片、音訊、影片或 PDF，再依使用者事先列好的選項，輸出各選項的機率或量表分數；同一份輸入可一次回答多個判斷題。這類「決策模型」適合分類、審查及排序，不必為每一項判斷生成一段長文字。Google AI Studio 與 Decisions API 已可試用，Gemini for business 則是<strong>公開預覽</strong>，不能將企業預覽視為全面正式上線。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Google 發布</a></p>
+<p>Google 稱模型在 Artificial Analysis Decision Index 得 <strong>79 分</strong>，與榜首並列，比前版高 13 分；端到端 API 延遲為 <strong>120–170 毫秒</strong>，並支援最長 256K token 的指定評估。每百萬輸入 token 標價 0.10 美元，輸出不另計費。這些是發布方列出的榜單、測試與價格，不代表任何影片、長文件或中文規則都能在相同時間得到可靠機率。企業需要用帶標準答案的資料檢查誤判、機率校準與人工覆核量，尤其不能把模型信心值直接當作合規結論。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Google 評測與服務說明</a></p>
+</article><article class="story"><h3>Tokenizers 1.0：模型沒換，讀入文字的前處理變快</h3><p>Hugging Face 12 月 16 日發布 <strong>tokenizers 1.0.0</strong>。分詞器把輸入文字切成模型可讀的 token 編號，若這一步耗時，後端 GPU 再快也要等。新版透過較快的文字切分、詞彙查找、快取及記憶體配置改寫，團隊在指定單執行緒測試報告相較 0.23 <strong>最高快 50 倍</strong>；比較 0.23.3 時，約 <strong>99.99%</strong> 的編碼結果得到相同 token 編號。這是函式庫更新，並非模型推理品質提升 50 倍。<a href="https://huggingface.co/blog/tokenizers-v1-release">Hugging Face 技術發布</a></p>
+<p>剩下的 0.01% 仍可能影響罕見文字及部分 BERT 類分詞器；官方特別列出 Unicode 表與標點處理差異。新版提供瀏覽器使用的 WebAssembly 綁定，但<strong>Transformers 目前仍用 0.23</strong>，因 1.0 尚缺部分視窗切分與 token 位元組位置等功能。要升級現有服務，應用實際中英混合、設備代碼和特殊符號比對編碼結果，再量測端到端延遲；不能把單項基準當成整個系統的加速幅度。<a href="https://huggingface.co/blog/tokenizers-v1-release">相容性與後續路線</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>商務推薦模型縮小四倍多，仍要看正式流量</h3><p>ProsusAI 12 月 16 日公布內部 <strong>Magnet</strong> 推薦模型蒸餾案例：以 9B 模型的候選商品機率分布訓練 2B 學生模型，讓較小模型學到多個合理選項的排序。團隊報告商品排序 Hit@10 由教師的 <strong>94.7%</strong> 降至 <strong>93.6%</strong>，而領域問答保留程度較差。兩組正式環境 A/B 測試中，推播每則帶來的訂單增 <strong>7.7%</strong>，首頁整體訂單增 <strong>6.34%</strong>；對照組與下游任務不同，數字不能互相比，也不能直接套到其他零售商。文章是工程與測試分享，沒有宣稱開放權重。<a href="https://huggingface.co/blog/ProsusAI/commerce-model-distillation">ProsusAI 原文</a></p>
+</article><article class="story"><h3>訓練資料品質：讓代理提出檢查表，再由人驗證</h3><p>Adaption Labs 12 月 16 日發表以代理整理過去訓練失敗案例、產生資料品質檢查表的方法，再用檢查表篩選訓練樣本。固定各取一萬筆資料微調 Llama 3.3 70B，團隊報告在一般、醫療、法律、科技四類測試，相對隨機抽樣的勝率增幅為 <strong>9.4%–13.2%</strong>。這是團隊自建題集與訓練配置下的結果；檢查表也可能漏掉少見錯誤，醫療及法律資料仍要專家審核。真正可借鑑的是把「為何剔除這筆資料」留下可查的規則紀錄。<a href="https://huggingface.co/blog/adaptionlabs/automated-data-quality-control-agentic-checklist">Adaption Labs 研究</a></p>
+</article><article class="story"><h3>開放與封閉模型的安全爭論，Hugging Face 提出政策建議</h3><p>Hugging Face 12 月 16 日啟動政策備忘錄系列，首篇主張支援防禦性資安工具、透明評測及 AI 事件揭露機制，並建議分享代理事故的操作軌跡。這是<strong>供政策討論的立場與提案</strong>，不是新法規、已生效標準或新的安全產品。對使用者的實際提醒是：比較模型開放程度時，也要問誰能通報漏洞、誰能重測風險、事故資料能否供外部查核。<a href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security">Hugging Face 備忘錄</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>影像品檢：先分流待複查件，保留人工放行</h3><p><strong>假設試點：</strong>產線已有合格與瑕疵影像，另有每種瑕疵的書面判準。可讓 Decision 2 對同一張圖回答「是否有刮傷」「嚴重度幾級」等固定問題，將高風險與低信心件交給品保員；模型不得直接放行。先以不同光源、角度與批次建立標準答案，量測漏判、誤報、校準程度、每百件人工複核分鐘數與每件成本。新的瑕疵類型出現時，需更新題目與驗收集。</p>
+</article><article class="story"><h3>工單文字與推薦：把前處理和成效分開驗證</h3><p><strong>假設試點：</strong>系統整合商每日整理大量中英混寫的維修工單，可先在測試環境比較新舊分詞器對零件代碼、符號及中文斷詞的結果；若編碼一致，再測整條分類流程的延遲。電商團隊若想試小型推薦模型，先用離線排序題和小流量 A/B 測訂單、退貨及使用者體驗，由營運團隊決定是否擴大。ProsusAI 的成果屬其自家資料和產品，並非這兩個假設試點的實測。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>決策 API 的預算，應以「正確處理一件」計算</h3><p><strong>本報分析：</strong>企業買分類服務，常為節省文件分流、影像複查與人工判讀時間。Google 的低輸入單價讓多題同批評分較容易試算，但還要計入影像或影片的輸入量、錯判補救、規則維護與人工複核。供應商可按經確認的處理件數或受管規則集收費；採購時比較每件<strong>正確且可追溯</strong>的總成本，避免只看毫秒與 token 價格。</p>
+</article><article class="story"><h3>小模型與資料檢查，收益來自服務流程而非模型大小</h3><p><strong>本報分析：</strong>大流量推薦每次推論成本都會放大，ProsusAI 的 2B 蒸餾顯示針對排序任務縮小模型可能有價值，但領域問答能力會折損。資料品質服務則可把檢查表、抽樣覆核與變更紀錄列為交付項。客戶付款的理由是少錯單、少重訓，以及能說明模型為何採用某批資料；成本包含人工標註、A/B 實驗、監測與異常回退。兩項研究的增幅都需要在客戶資料上重新驗證。</p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核至 2026 年 12 月 17 日台灣時間 09:42。Tokenizers、ProsusAI、Adaption Labs 與 Hugging Face 備忘錄均標示 12 月 16 日發布；Gemini Decision 2 於 12 月 15 日發布，屬 72 小時補充。測試數據由發布方自報，本報未重測；場域與商業段落為假設及分析。</p>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Google：Gemini Decision 2 發布與服務說明</a></li>
+<li><a href="https://huggingface.co/blog/tokenizers-v1-release">Hugging Face：tokenizers 1.0.0 技術發布</a></li>
+<li><a href="https://huggingface.co/blog/ProsusAI/commerce-model-distillation">ProsusAI：Magnet 模型蒸餾案例</a></li>
+<li><a href="https://huggingface.co/blog/adaptionlabs/automated-data-quality-control-agentic-checklist">Adaption Labs：代理檢查表與資料品質研究</a></li>
+<li><a href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security">Hugging Face：開放模型與安全政策備忘錄</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 查核截止：2026 年 12 月 17 日 09:42（台灣時間）</div></footer></body></html>
