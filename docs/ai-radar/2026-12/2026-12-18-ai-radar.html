@@ -1,0 +1,112 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-18</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 18 · 平日版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">Mistral 5 預覽登場，代理分工走向可替換模組</p><p>Mistral 推出 Nano 與 Flash 預覽模型，IBM 更新 Granite Switch；生物研究、代理協作與人形機器人資料亦有新進展。</p><div class="hero-meta"><span>2026 年 12 月 18 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 18 日台灣時間 09:48。主窗為過去 24 小時，以下五則均於 12 月 17 日發布。數字依發布方的測試條件解讀；場域案例與商業延伸另行標示。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Mistral 5 預覽：兩種容量，部署成本要一起算</h3><p>Mistral 12 月 17 日發布 <strong>Mistral 5 Nano 與 Flash 的預覽版</strong>，與 NVIDIA 共同預訓練，權重可下載，也可透過 API 使用。兩者採混合專家架構：推論時只啟用部分參數，藉此降低每次運算量；但載入權重仍需要足夠記憶體。Nano 約有 <strong>950 億總參數、70 億啟用參數</strong>，Flash 約有 <strong>4,220 億總參數、240 億啟用參數</strong>。Mistral 稱 Nano 可在單張 NVIDIA Hopper GPU 運行；這項說法不能直接套用到 Flash，也不等於一般企業已能用現有設備低成本上線。<a href="https://mistral.ai/news/mistral-5/">Mistral 發布</a></p>
+<p>公司報告 Flash 在其 200 個未參與訓練的程式任務中解出 <strong>77%</strong>，並列出晶片設計、機械 CAD 與資安評測；這些測試可指示候選用途，仍須比對任務、工具與判分方式。Nano 模型卡列出的不同指標也有落差：資安指標表現強，程式代理指標卻未全面領先同級模型。兩款均屬<strong>預覽</strong>，授權為 Mistral Ecosystem Open-Weight 5、修改過的 MIT 條款；商用部署應先核對使用條件。以開放權重、單次 API 價格或參數量任一項，都不足以決定採用。<a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">模型卡</a> · <a href="https://mistral.ai/news/mistral-5/">發布與定價</a></p>
+<p>若工作含長文件、程式庫或圖像，還需檢查實際記憶體占用、長內容遺漏率與輸出可驗證性，並固定比較時的上下文長度和工具配置。</p>
+</article><article class="story"><h3>Granite Switch 4.1.2：把分流和查核做成可換的模型模組</h3><p>IBM 12 月 17 日更新 <strong>Granite Switch 4.1.2</strong>，為 Granite 4.1 的 8B 與 30B 底模重訓 Decision adapter。Adapter 是附在底模上的小型權重，可替換某項能力而不必重訓整個模型。IBM 稱 30B 版本在 Jev Decision Index 由 <strong>53.8 升至 67.6</strong>，8B 由 <strong>48.2 升至 64.4</strong>。新版也把提問澄清、可回答性、幻覺檢查及引文產生等模組包成 MCP 工具，供其他具工具呼叫能力的模型使用。<a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2">IBM 技術發布</a></p>
+<p>IBM 用內部 AskIBM 工單代理做實驗：三個分流與防護模組在一張 GPU 上的實驗室測試中，每輪中位時間 <strong>3.65 秒</strong>；現行 Claude Sonnet 5 分流呼叫為 <strong>8.5 秒</strong>。新路由器在一千筆未見過的對話中，與現行模型的「回答或轉交」判斷相同率為 <strong>85%</strong>。相同率不是正確率，實驗室延遲也不是正式環境的端到端延遲。與昨天的 Gemini Decision 2 相比，今天的新意在於可把分流、查核模組接到既有代理流程，而不是又多一個分類分數。<a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2">IBM 實驗與限制</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>Claude 提出數百項生物學待驗證命題</h3><p>Anthropic 12 月 17 日推出 <strong>Claude Conjectures</strong>。研究團隊讓多個 Claude 代理分析公開基因體資料，從數萬個候選想法整理出數百項附證據的命題，並宣布最高 <strong>一億美元</strong>的研究補助計畫。官方明言這些是<strong>尚未經實驗證實</strong>的 conjectures；四項只有初步實驗支持。這是研究線索與資助機制的發布，不等於發現已獲學界確認，後續須看獨立實驗及陰性結果能否公開。<a href="https://www.anthropic.com/conjectures">Anthropic 公告</a></p>
+</article><article class="story"><h3>SmolSwarm：教小模型合作，比單純增加代理更省 token</h3><p>Hugging Face 12 月 17 日公開 <strong>SmolSwarm-9B</strong>、訓練資料和方法：把 Qwen3.5-9B 以 <strong>4,119 筆</strong>經篩選的合作解題軌跡微調。團隊在 AoPS 數學題測得，四個微調後代理答對 <strong>76.0%</strong>，平均用 <strong>75,600 個輸出 token</strong>；十六個原版代理為 <strong>74.6%</strong>、約 <strong>360,000 個</strong>。差距約 4.8 倍，範圍僅限其數學題與設定，不能推論一般企業多代理任務也會同幅省費。<a href="https://huggingface.co/blog/smolswarm">Hugging Face 研究</a></p>
+</article><article class="story"><h3>Unitree 開放人形機器人全身操作資料</h3><p>Unitree 12 月 17 日發布 <strong>UnifoLM-WBT-Dataset V3.0</strong>：G1 人形機器人約 <strong>300 小時、25,760 段操作、213 種任務</strong>，涵蓋八類場景，含頭部與手腕同步影像及關節、手部狀態。這批資料讓研究者能重做訓練與比較；資料公開本身沒有證明機器人能在陌生工廠穩定完成作業，場景轉移與安全停機仍須另測。<a href="https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30">Unitree 資料說明</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>晶片設計：先讓模型提 RTL 修補，再由驗證流程裁決</h3><p><strong>假設試點：</strong>晶片團隊在內網保存 RTL 設計與歷史失敗案例，可用 Mistral 5 Flash 草擬錯誤定位、修補建議及測試；工程師審核變更後，交由既有模擬、形式驗證和回歸測試決定是否合併。先用已知缺陷建立盲測集，量測修補通過率、誤改比例、工程師複查時間及 GPU 成本。Mistral 的公開評測只是選型線索，不能替代自家製程和工具鏈驗證。</p>
+</article><article class="story"><h3>企業客服：把「轉給誰」當成可量測的獨立步驟</h3><p><strong>假設試點：</strong>維修客服收到設備序號、保固與故障描述，先以 Granite Switch 模組判斷補問資料、查知識庫或轉交工程師；最終答覆仍由既有系統生成，保固承諾由人員核准。必須有去識別的歷史工單與正確分流標籤，並量測錯轉、漏轉、整輪等待時間、人工接手比例與資安攔截誤報。IBM 的 85% 是與舊模型一致率，試點需另建立人工標準答案。</p>
+</article><article class="story"><h3>機器人備料：資料能幫忙訓練，現場仍要逐步放行</h3><p><strong>假設試點：</strong>工廠想讓人形機器人把零件盒搬到工位，可先用 Unitree 資料檢查視角與動作標註，再補錄自家貨架、盒型和人員動線。先在隔離區測抓取成功率、跌落與碰撞次數、人工介入頻率，由現場安全主管設定停止條件；公開資料的任務數不能當作量產可靠度。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>開放權重模型的帳，會從 API 轉向整套部署</h3><p><strong>本報分析：</strong>想保護晶片設計或機密工單的客戶，可能願意為內部部署付費。Mistral 的 Nano 有單卡運行訴求，Flash 提供較大能力；真正報價需含 GPU 占用、工程維護、權重授權、評測與人工覆核。供應商若能交付可重跑的任務測試和每件合格成果成本，比只販售低單價 token 更容易說服採購。預覽模型版本變動，也要納入回歸測試預算。</p>
+</article><article class="story"><h3>代理和科研的價值，取決於下一步能否驗證</h3><p><strong>本報分析：</strong>IBM 把分流與查核拆成模組，可能讓企業按任務採購與更新能力；付費理由是少等候、少轉錯、可追查，而不是多裝一個模型。SmolSwarm 指向另一筆成本：代理彼此溝通的 token 與等待時間。生物研究則相反，Claude Conjectures 增加的是可測想法，昂貴環節仍是實驗室驗證與發表。這些是市場延伸判斷，尚無跨企業投資報酬實測。</p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核至 2026 年 12 月 18 日台灣時間 09:48。五項消息均於 12 月 17 日發布，屬主窗。Mistral、IBM、Hugging Face 與 Unitree 的數字為各發布方報告；Anthropic 的命題尚未經完整實驗證實。本報未獨立重跑模型或機器人測試；場域為假設試點，商業段為分析。</p>
+<ul>
+<li><a href="https://mistral.ai/news/mistral-5/">Mistral：Mistral 5 Nano 與 Flash 預覽發布</a></li>
+<li><a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">Mistral：Nano 模型卡</a></li>
+<li><a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2">IBM：Granite Switch 4.1.2 技術發布</a></li>
+<li><a href="https://www.anthropic.com/conjectures">Anthropic：Claude Conjectures</a></li>
+<li><a href="https://huggingface.co/blog/smolswarm">Hugging Face：SmolSwarm 研究與權重</a></li>
+<li><a href="https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30">Unitree：UnifoLM-WBT-Dataset V3.0</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-18 · 來源與數據見文末</div></footer></body></html>
