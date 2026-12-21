@@ -1,0 +1,112 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-21</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 21 · 週一版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">快模型接手多步驟工作，本機代理開始讀影片</p><p>Gemini Helium 主打高流量任務，Meta 開放 Glimmer 1.5 權重；即時影音、領域調模與數學證明也出現新進展。</p><div class="hero-meta"><span>2026 年 12 月 21 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 21 日台灣時間 09:49。週一涵蓋 12 月 18 日至 20 日的週末窗口；本期五項消息的官方公告均標示 12 月 18 日。以下區分可用服務、開放權重、早期試用與研究結果。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Gemini Helium：快模型開始接手多步驟工作</h3><p>Google 12 月 18 日推出 <strong>Gemini Helium</strong>，已在 Gemini API、AI Studio 等開發者入口提供，也陸續進入 Gemini app 與企業服務。它面向大量請求、平行子代理和多步驟工作，具 <strong>100 萬 token 上下文</strong>；API 標價每百萬輸入 token <strong>1.50 美元</strong>、輸出 <strong>7.50 美元</strong>。這是可用模型與分階段推廣的產品發布，部分 Workspace 功能仍依訂閱資格陸續開放。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google 公告</a></p>
+<p>Google 報告，在預設思考設定下，Helium 達到舊版 Hydrogen 的最高綜合分數，同時少用逾 <strong>40% 輸出 token</strong>；在自家即時程式工作測試，中等思考設定的<strong>估算</strong>成本低 20%–30%。兩組比較的思考等級、任務與計費方式不同，不能合併成「所有工作便宜三成」。SWE-sweep 修程式測試在一套代理工具下得 9.1%，換另一套工具為 18.9%，也提醒買方：代理的工具配置會改變成績。選型應量測同一批任務的完成率、回退率、整輪時間及總成本。<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google 評測</a></p>
+</article><article class="story"><h3>Muse Glimmer 1.5：本機多模態代理要把記憶體帳算清楚</h3><p>Meta 12 月 18 日釋出 <strong>Muse Glimmer 1.5</strong> 的權重與本機推論工具。它是 <strong>300 億參數的稠密模型</strong>，接收文字、圖片、影片並輸出文字；另提供 INT4、NVFP4 四位元量化版本與輔助推論權重，採 Apache 2.0 發布。稠密模型每步會使用整個模型，與上期 Mistral 5 的混合專家架構不同；兩者不能只用總參數比誰更省。Meta 評測表列 VideoMME v2 為 <strong>66.0</strong>，前版 Glimmer 1.0 為 <strong>52.3</strong>，但需注意設定及測試條件。<a href="https://research.meta.ai/blog/muse-glimmer-1-5">Meta 發布</a> · <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B">模型卡</a></p>
+<p>Meta 稱量化後，<strong>100 萬 token</strong> 的模型權重加 KV 快取約需 21.8–22.1 GiB，另有約 2.5–3.5 GiB 運算緩衝；24 GB 顯卡若要放完整長上下文，還得把視覺編碼器移到 CPU。這是指定配置下的容量估計，不代表各種電腦都能流暢處理百萬字元。模型卡也提醒，改動權重後原安全評測不可沿用；企業需用自己的視訊長度、工具權限和中文資料測速度與錯誤率。<a href="https://research.meta.ai/blog/muse-glimmer-1-5">Meta 部署說明</a> · <a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B">模型卡限制</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>GPT-Live-1.2 把即時畫面接進雙向語音</h3><p>OpenAI 12 月 18 日讓 <strong>GPT-Live-1.2</strong> 在對話時同時聽、說、看影片或手機畫面；付費用戶的行動版 ChatGPT 可開啟即時影像，開發者也能透過 API 使用。模型先處理對話，較複雜的查詢交給後端模型，前端<strong>不能直接呼叫工具</strong>。API 影音通話標價每分鐘 <strong>0.07 美元</strong>，後端模型與工具另計。官方也承認可能漏看快速動作、誤讀小字或以為使用者完成了其實跳過的步驟。它適合輔助引導，不宜直接充當現場作業驗收。<a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI 發布</a> · <a href="https://developers.openai.com/api/docs/models/gpt-live-1.2">API 說明</a></p>
+</article><article class="story"><h3>Model Specializer：領域專家調模型，仍是研究原型</h3><p>Google Research 12 月 18 日介紹 <strong>Model Specializer</strong>，讓代理協助檢查資料、挑指標，再選提示優化或微調。在模擬開發環境的 <strong>13 組資料集</strong>上，團隊報告問題定義、切分與指標選擇有 <strong>98%</strong> 符合其規範；五個主要任務中，<strong>76%</strong> 的執行得到改善。它發現罕見類別時會捨棄虛高的整體正確率，改看各類均衡分數。這些是團隊的受控測試，系統目前開放<strong>早期試用申請</strong>，尚非可直接採購的成熟服務。<a href="https://www.research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/">Google Research 原文</a></p>
+</article><article class="story"><h3>數學代理產出可查證明，研究結論要看驗證紀錄</h3><p>Google Research 12 月 18 日整理 <strong>Cogentic</strong> 多代理系統的數學成果，包括把雙人賽局近似均衡的多項式時間保證從約三分之一推進至五分之一。團隊稱結果已由人類專家核對，或以 Lean 4 形式驗證；同時主動標示與他人同期或先行發現的重疊。這比只展示模型的「解題答案」多了可追查的證明鏈，但不同定理的驗證方式不盡相同，採信時仍應回到對應論文與證明檔。<a href="https://www.research.google/blog/mathematical-proof-discovery-with-gemini/">Google Research 成果</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>設備維修：讓即時畫面協助定位，停機與復機由人決定</h3><p><strong>假設試點：</strong>維修員對著設備拍攝，GPT-Live-1.2 可依畫面和口述提示下一個檢查點，後端再查授權的手冊與工單。先準備故障影片、料號、停機規範與標準答案，量測漏看警示、錯誤步驟、等待時間及每次通話成本。涉及拆蓋、送電或復機，仍由合格技師確認；畫面快速移動時需明確要求停下重拍。</p>
+</article><article class="story"><h3>內網工程助理：先試可控的本機模型，再比較外部 API</h3><p><strong>假設試點：</strong>工廠的設備圖與維修紀錄不能離開內網，可用 Glimmer 1.5 的量化版讀圖、查規範並草擬工作單；同批去識別任務再與 Helium API 比較。資料前提是經整理的圖檔、權限與版本紀錄。量測正確引用、工具誤用、延遲、顯存及維護成本，由工程師核准每份正式變更單。部署地點並不保證答案可靠。</p>
+</article><article class="story"><h3>小樣本品檢：讓試作代理先抓資料漏洞</h3><p><strong>假設試點：</strong>品保部門想用少量瑕疵照片與說明做分類，可借鏡 Model Specializer 的流程：按批次分開訓練與測試、檢查罕見缺陷是否被忽略，再由資料科學家選指標和是否微調。先看漏判、各缺陷類別召回率與人工覆核時間；研究原型的 98% 數字不可當作自家產線保證。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>快 API 與本機權重，付款理由落在不同成本</h3><p><strong>本報分析：</strong>大量客服和工程查詢會為每次推論付費，Helium 的價值要以每件完成工作與回退成本衡量；敏感圖資若需留在企業內，Glimmer 的權重與量化版本則提供另一種控制方式。本機方案的報價要含 GPU、電力、升級、監測與安全驗收，API 方案要含流量、權限與資料治理。模型榜單只負責縮小候選清單，不能代替總持有成本試算。</p>
+</article><article class="story"><h3>即時影像與調模代理，都需要可驗收的服務層</h3><p><strong>本報分析：</strong>影音客服可按有效協助的維修件、人工接手率與通話分鐘計費，但必須把畫面誤判和後端查詢成本算進去。領域調模若把資料切分、指標選擇、回歸測試做成可查交付物，客戶可能願為縮短試作週期付款；Model Specializer 的成果目前僅屬研究示範。數學代理的證明檔則提示另一個服務方向：提供可由專家重查的成果，而非只販售生成文字。</p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核至 2026 年 12 月 21 日台灣時間 09:49。以下官方公告均標示 12 月 18 日，納入週末窗口。Google 與 Meta 的性能數據、Google Research 的原型測試及數學成果，依發布方條件描述；本報未獨立重跑。場域為假設試點，商業段為分析。</p>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google：Gemini Helium 發布與評測</a></li>
+<li><a href="https://research.meta.ai/blog/muse-glimmer-1-5">Meta：Muse Glimmer 1.5 發布與部署說明</a></li>
+<li><a href="https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B">Meta：Muse Glimmer 1.5 模型卡</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI：GPT-Live-1.2 發布</a></li>
+<li><a href="https://developers.openai.com/api/docs/models/gpt-live-1.2">OpenAI：GPT-Live-1.2 API 與定價</a></li>
+<li><a href="https://www.research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/">Google Research：Model Specializer 研究原型</a></li>
+<li><a href="https://www.research.google/blog/mathematical-proof-discovery-with-gemini/">Google Research：Cogentic 數學成果</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-21 · 來源與數據見文末</div></footer></body></html>
