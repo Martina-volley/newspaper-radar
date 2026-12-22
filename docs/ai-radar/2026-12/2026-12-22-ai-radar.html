@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-22</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 22 · 週二版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">強模型走向工程設計，商業化也分出權限層級</p><p>Claude 5.6 正式上線；GPT-Ada 透過限定合作進入晶片與工程設計，資安專用模型同步擴大受管制使用。</p><div class="hero-meta"><span>2026 年 12 月 22 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 22 日台灣時間 09:50。本期聚焦 12 月 21 日的官方發布，區分一般可用模型、限定合作計畫與研究成果。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Claude 5.6 雙模型：看整件任務的成本，不只看單價</h3><p>Anthropic 12 月 21 日發布 <strong>Claude Opus 5.6 與 Sonnet 5.6</strong>。兩者已在 Claude 平台及主要雲端平台提供，免費帳戶預設可用 Sonnet 5.6；API 每百萬輸入／輸出 token 分別為 Opus <strong>4／20 美元</strong>、Sonnet <strong>2／10 美元</strong>，與前代相同。Opus 偏向複雜程式、視覺與空間工作，Sonnet 面向大量日常工作。這是已上線的產品更新，並非研究預告。<a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic 發布</a></p>
+<p>Anthropic 的 FrontierCode 2.0 主測試中，Opus 5.6 在最高思考設定得 <strong>57.6%</strong>，前代 47.3%；Sonnet 5.6 為 52.1%，前代 42.2%。但 Terminal-Bench 4.1 的 Sonnet 成績是 <strong>67.9%</strong>，略低於前代 68.8%，不能概括為每項能力都進步。官方也指出，Sonnet 在 Claude Code 預設設定會多取用工具內容，單件成本約增 10%。企業選型應以同一批任務比較完成率、人工修正量、延遲與全程花費；跨廠商榜單的思考設定與代理工具未必一致。<a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic 評測條件</a></p>
+<p>這次更新還帶來較強的空間理解與視覺設計能力。Anthropic 展示 Opus 在電路板設計測試中，五次嘗試有三次通過其所有檢查；影片中的板子經模擬與自動審查，<strong>未實際製造</strong>。把這類示範帶進企業前，應先確認檢查規則是否涵蓋供應鏈、製程容差與法規要求。</p>
+</article><article class="story"><h3>GPT-Ada：工程能力進入限定合作，尚非全面開放</h3><p>OpenAI 12 月 21 日推出 <strong>Voyager</strong> 合作計畫，首個供合作夥伴使用的模型為 <strong>GPT-Ada</strong>。計畫先邀少數企業與研究機構；有的夥伴可直接使用模型，有的由 OpenAI 研究員代跑仍在開發的能力。OpenAI 表示，合作客戶將能在 Codex、API 或夥伴平台使用 GPT-Ada，但未公布一般開放時程。讀到其展示時，須先辨認哪項由 GPT-Ada 執行，哪項由其他候選模型完成。<a href="https://openai.com/index/voyager/">OpenAI Voyager</a></p>
+<p>在一項 64 位元 RISC-V 處理器設計測試中，OpenAI 稱模型在最高思考設定下，有 <strong>90%</strong> 的設計通過功能、面積與效能條件；效能來自模擬與估算，並非已量產晶片。機器人搬運與汽車外形案例也分別屬實驗室測試或設計模擬。這些訊號顯示模型開始連接設計、模擬、驗證工具，但工程落地仍要經物理測試、可靠度與安全驗收。<a href="https://openai.com/index/voyager/">OpenAI 方法與限制</a></p>
+<p>OpenAI 另稱 GPT-Ada 協助重寫推論用的 GPU 程式，讓特定服務在相近延遲下提高逾三成吞吐量。這是特定硬體、模型與工作負載的測試，採購者不能直接套用到自家機房；較可靠的做法是用固定流量、品質門檻與電力成本重測，並保留原版本供回退。</p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>GPT-6.2 Cyber：受管制的資安專用模型</h3><p>OpenAI 12 月 21 日發布 <strong>GPT-6.2 Cyber</strong>，透過 Daybreak Red 向選定客戶開放，並在 Blue 擴大其他模型的防禦測試。官方在 ExploitBench Plus 的已知 Chrome 漏洞測試稱任意程式碼執行成功率 <strong>82.7%</strong>；這是特定基準，不代表所有真實系統的成功率。它也能分析編譯後的程式與韌體、提出修補並測試。對企業資安團隊，值得關注的是「掃描實際交付的二進位檔」工作流與授權門檻，不能把受限開放寫成一般 API 已能使用。<a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI 發布</a></p>
+</article><article class="story"><h3>對齊報告公開了訓練與稽核的盲區</h3><p>Anthropic 同日公開兩份技術報告，說明預訓練、監督微調、強化學習各階段如何介入模型行為，並以內部真實流量回放和對抗測試評估。官方承認評測較容易抓到明顯、常見的失誤，對少見且隱蔽的錯誤較弱。這使企業採購時有更具體的追問：能否取得與自身任務相近的錯誤樣本、回退紀錄和人工審核方式？<a href="https://www.anthropic.com/research/aligning-claude">Anthropic 研究說明</a></p>
+</article><article class="story"><h3>物理研究是預印本進展，尚待同行檢驗</h3><p>OpenAI 公布兩篇物理學者與 GPT-Ada 合作的<strong>預印本</strong>：一篇研究加速膨脹宇宙在 M 理論中的模型，另一篇提出在時空格點上模擬標準模型粒子的原理方法。研究者與模型共同推導、計算與檢查；目前是理論成果，不能說 AI 已證實宇宙成因或完成實時粒子模擬。其可借鏡之處是保留人類學者可審查的計算與證明鏈。<a href="https://openai.com/index/gpt-ada-physics/">OpenAI 科學說明</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>硬體研發：先讓模型提出設計，再交給模擬與實測</h3><p><strong>假設試點：</strong>電子廠要縮短控制板設計迭代，可在規格、功耗上限與元件庫固定後，讓模型草擬配置及線路，再送既有 EDA 工具跑電氣、散熱與可製造性檢查。需有版本化規格、設計規則和歷史失敗樣本；量測每輪可行方案數、工程師修正時間、實測不合格率與整體成本。簽核、打樣及量產放行由硬體工程師負責。Voyager 目前是限定合作，這個流程屬試點構想。</p>
+</article><article class="story"><h3>企業文件稽核：以錯誤清單檢驗 Sonnet，而非看漂亮摘要</h3><p><strong>假設試點：</strong>採購團隊每月核對數百頁合約、報價單與試算表，讓 Sonnet 5.6 標示條款不一致和欄位錯置。先用已標註的舊案做盲測，限制讀取權限並留下引用位置；量測漏報、誤報、每件複核時間及模型與人工總成本。採購與法務人員確認後才對外發出修訂。Anthropic 的示範數字只適用原測試，不能直接當作自家驗收目標。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>客戶可能為「可驗證設計迭代」付費</h3><p><strong>本報分析：</strong>Voyager 的合作形態把模型、領域資料、設計工具與專家一起賣給少數高價值工程客戶。若設計迭代從數週縮到數天，付費理由可落在工程工時與更快排除不可行方案；但模型推論、模擬算力、資料整理、專家驗證都計入成本。真正能擴張的產品可能是保留規格、模擬結果與簽核紀錄的工作流，而非單次生成的設計圖。現有公告不足以推估投資報酬。</p>
+</article><article class="story"><h3>強模型的商業邊界也成為產品條件</h3><p><strong>本報分析：</strong>Opus／Sonnet 5.6 的同價升級與 GPT-6.2 Cyber 的分級授權，顯示模型採購同時涉及能力、可用權限及風險控管。Anthropic 對部分生物、密碼學和大型模型預訓練請求會轉向舊模型；Daybreak 則需申請。導入者應把實際可執行的任務範圍、阻擋率、資料留存與升級流程寫入評估，避免已付費卻在關鍵工作時才發現功能受限。<a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic 可用範圍</a> · <a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI Daybreak</a></p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核至 2026 年 12 月 22 日台灣時間 09:50。以下官方消息標示 12 月 21 日；模型測試、工程示範與資安基準依發布方資料，未獨立重跑。物理成果為預印本。場域為假設試點，商業段為分析。</p>
+<ul>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic：Opus 5.6 與 Sonnet 5.6 發布、評測及可用範圍</a></li>
+<li><a href="https://openai.com/index/voyager/">OpenAI：Voyager 與 GPT-Ada</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI：GPT-6.2 Cyber 與 Daybreak</a></li>
+<li><a href="https://www.anthropic.com/research/aligning-claude">Anthropic：對齊訓練與評測方法</a></li>
+<li><a href="https://openai.com/index/gpt-ada-physics/">OpenAI：GPT-Ada 參與物理研究</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-22 · 來源與數據見文末</div></footer></body></html>
