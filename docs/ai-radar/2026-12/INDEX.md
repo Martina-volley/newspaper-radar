@@ -1,9 +1,10 @@
 # 你的AI觀察雷達｜2026 年 12 月
 
-共 16 期。依日期由新到舊排列；HTML 為閱讀版，Markdown 為文字版。
+共 17 期。依日期由新到舊排列；HTML 為閱讀版，Markdown 為文字版。
 
 | 日期 | 閱讀版 | 文字版 |
 |---|---|---|
+| 2026-12-23 | [HTML](2026-12-23-ai-radar.html) | [Markdown](2026-12-23-ai-radar.md) |
 | 2026-12-22 | [HTML](2026-12-22-ai-radar.html) | [Markdown](2026-12-22-ai-radar.md) |
 | 2026-12-21 | [HTML](2026-12-21-ai-radar.html) | [Markdown](2026-12-21-ai-radar.md) |
 | 2026-12-18 | [HTML](2026-12-18-ai-radar.html) | [Markdown](2026-12-18-ai-radar.md) |

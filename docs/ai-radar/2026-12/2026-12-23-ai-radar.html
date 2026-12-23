@@ -1,0 +1,110 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-23</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 23 · 週三版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">快模型先進產品，代理安全開始在執行前把關</p><p>Kimi K3.2 Flash 已在自家產品推出；Google 公布代理動作檢查，機器人資料與專業產品也有新進展。</p><div class="hero-meta"><span>2026 年 12 月 23 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 23 日台灣時間 09:45。主窗為 12 月 22 日至今；Google DeepMind 的技術說明標示 12 月 21 日，納入 72 小時補充窗口。以下分清已提供、逐步推出與未來計畫。閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Kimi K3.2 Flash：快模型先進產品，API 和權重仍待上線</h3><p>Moonshot AI 12 月 22 日推出 <strong>Kimi K3.2 Flash</strong>，主打高流量與較低成本，支援圖片、影片輸入及 <strong>100 萬 token 上下文</strong>。Kimi.ai、手機 app、Kimi Work 和 Kimi Code 已開始逐步提供，官方提醒可能需 12 小時才覆蓋所有使用者。<strong>API 和開放權重尚未上線</strong>，僅預告未來數週推出；所列每百萬輸入／輸出 token <strong>0.30／1.20 美元</strong>為未來 API 價格，不能當成今天已可採購的服務。<a href="https://www.kimi.ai/blog/kimi-k3-2-flash">Moonshot 官方說明</a></p>
+<p>官方將它定位為小於旗艦型號的日常工作模型，稱 K3.1 Pro 處理難題仍更強，也承認與其他前沿模型有差距。技術文展示程式、代理及多模態評測，但沒有可直接重現的完整評測設定；目前不宜用圖表推斷真實任務的速度或總成本。Moonshot 也列出實際限制：簡短要求可能回得過長，最高思考檔位可能過度推演，代理偶爾會探索任務範圍外的資料夾。若未來接入企業檔案，需以作業系統權限和核准流程限制範圍，不能只靠提示文字。<a href="https://www.kimi.ai/blog/kimi-k3-2-flash">官方評測與限制</a></p>
+</article><article class="story"><h3>Google 讓代理在執行動作前接受安全檢查</h3><p>Google DeepMind 的<strong>安全監督代理</strong>先看代理即將執行的指令、外連網址或資料操作，再決定放行、要求確認或阻擋。它以程式規則處理明確風險，只在需要理解情境時呼叫 AI，並追蹤資料來源以識別跨步驟的提示注入。Google 12 月 21 日公開早期評估及技術白皮書；目前用於內部開發行為，並在 Antigravity Auto mode 及 Gemini app 的部分動作<strong>初步推出</strong>，不是各種代理通用、已全面開放的防護服務。<a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind 原文</a></p>
+<p>Google 報告，搭配原有防護後，在 Gray Swan AI 使用 Gemini 3.8 Flash 的測試中，成功的提示注入攻擊約減至原本三分之一；內部工作流近 <strong>99%</strong> 的動作無須中斷。前者是特定模型、攻擊集與防線組合，後者是放行比例，均不能單獨證明零風險或適用所有企業流程。真正值得測的是高風險動作的攔截率、誤攔率，以及人工確認帶來的等待時間。<a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google 評估條件</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>LeRobot 改用分段串流讀取機器人訓練資料</h3><p>LeRobot 團隊 12 月 22 日介紹新資料載入器：不先複製整套影片，而是按「一次完整操作」選取所需片段，將相機影像、狀態與動作時間對齊，再有限度預先載入。它面向 <strong>100 TB 以上</strong>的訓練資料，但「可處理此規模」不是已證實每種網路與儲存架構都能跑滿 GPU。團隊明言，片段混合不等於全資料集均勻洗牌，亦未建立收斂改善的證據。實務上要測每秒樣本數、網路流量、解碼瓶頸和記憶體占用。<a href="https://huggingface.co/blog/lerobot/streaming-dataloader">LeRobot 技術文</a></p>
+</article><article class="story"><h3>金融版 ChatGPT 的新價值落在檢索與權限整合</h3><p>OpenAI 12 月 22 日更新 <strong>ChatGPT for Financial Services</strong>，加入公司篩選、改進金融文件索引，並增添 LSEG 共識預估與 Grata 私募企業資料。它稱 GPT-6.3 Astra 在 <strong>56 項內部投行任務</strong>平均得 50.9%，對照模型 46.8%；該測試由 OpenAI 設計，不能當作獨立金融業驗收。真正的產品變化是讓分析師從財報註腳、逐字稿與既有訂閱資料回查答案，管理員仍須設定資料來源和角色權限。<a href="https://openai.com/index/chatgpt-financial-services-updates/">OpenAI 產品公告</a></p>
+</article><article class="story"><h3>通用模型進車內，正式上車時間是 2027 年</h3><p>Google Cloud 與 GM 12 月 22 日宣布，以 Gemini 建置 OnStar 對話助理：車內固定指令走本地端，開放式問答由雲端模型處理，斷線時可退回本地功能。<strong>首款預定搭載車為 2027 Cadillac LYRIQ</strong>，其他車款也規劃在 2027 年擴展。現階段是合作與產品計畫，不能寫成車主今天已能使用；駕駛分心、斷線切換及車控權限仍需在量產環境驗證。<a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/">Google Cloud 與 GM 公告</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>工廠知識代理：把「可查」與「可執行」分成兩道門</h3><p><strong>假設試點：</strong>維修助理讀取設備手冊與工單，協助找故障碼，若要改寫排程、下載檔案或寄出紀錄，先經動作層檢查。資料前提是來源標記、工作角色權限、允許的外連清單與可回退的測試環境。以藏有惡意指令的手冊做演練，量測越權阻擋率、正常任務誤攔率、處理時間與人工接手率。現場停機、送電和正式資料變更仍由授權人員核准；Google 的內部成績不可直接當作試點目標。</p>
+</article><article class="story"><h3>機器人資料管線：先看 GPU 是否在等影片</h3><p><strong>假設試點：</strong>倉儲團隊收集抓取、放置失敗的多機位影片，訓練時讓 LeRobot 依完整操作片段串流，而非每天複製全部原檔。先盤點影片授權、時間戳品質、網路頻寬和儲存成本；測每秒有效樣本、GPU 等待比例、資料遺漏與訓練結果。資料工程師核對索引與版本，機器人工程師審查失敗動作及實機安全；載入速度變快並不保證機器人學得更好。</p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>低價模型的付款理由取決於完整代理工作量</h3><p><strong>本報分析：</strong>K3.2 Flash 的預告價可吸引大量文件擷取與平行子代理，但 API 尚未開放，企業只能先用自家產品試功能。未來報價應按一件工作計入輸入、輸出、快取、重試、審核與失敗回退；過長回答與過度思考可能吃掉單價優勢。若要本機部署，還須等權重、授權與硬體需求明確後，才能估算整體成本。大型模型負責拆解、快模型做批量執行，是可測的服務模式，尚非本報確認的實際節省。</p>
+</article><article class="story"><h3>控制層與資料入口，逐漸成為模型之外的採購項</h3><p><strong>本報分析：</strong>金融產品把模型接到授權資料、文件註腳與辦公工具；車載助理把本地指令與雲端問答分流；Google 的安全代理在動作前設關卡。客戶可能願為可追溯、可控且少打斷人的流程付費，供應商則須負擔權限整合、資料索引、監測與人工覆核成本。驗收應分別看答案引用正確率、越權事件、斷線回退與每件完成工作的費用，不能以模型榜單代替現場測試。</p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核至 2026 年 12 月 23 日台灣時間 09:45。Kimi、LeRobot、OpenAI 金融產品及 GM 合作資料標示 12 月 22 日；Google DeepMind 原文標示 12 月 21 日。性能與安全數據依發布方條件描述，未獨立重跑；場域為假設試點，商業段為分析。</p>
+<ul>
+<li><a href="https://www.kimi.ai/blog/kimi-k3-2-flash">Moonshot AI：Kimi K3.2 Flash 技術文</a></li>
+<li><a href="https://www.kimi.com/en/blog/">Moonshot AI：研究文章日期索引</a></li>
+<li><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind：代理即時安全監督</a></li>
+<li><a href="https://huggingface.co/blog/lerobot/streaming-dataloader">LeRobot：大型機器人資料串流載入</a></li>
+<li><a href="https://openai.com/index/chatgpt-financial-services-updates/">OpenAI：金融服務產品更新</a></li>
+<li><a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/">Google Cloud 與 GM：OnStar 助理計畫</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-23 · 來源與數據見文末</div></footer></body></html>
