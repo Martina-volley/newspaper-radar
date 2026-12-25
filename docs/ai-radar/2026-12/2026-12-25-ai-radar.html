@@ -1,0 +1,107 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-25</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 25 · 週五版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">快模型發布了，真正的考題仍是整件任務</p><p>騰訊公開 Hy4.1 Flash 與量化權重，提供一條新部署路線。另兩份近期研究與實作提醒我們：機器人需要的是可執行的訊息，企業知識助理需要的是能找出錯誤原因的評測。今天聚焦可取得的成果與它們還沒證明的事。</p><div class="hero-meta"><span>2026 年 12 月 25 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 25 日台灣時間 12:49。排程延後觸發，必要時回看 72 小時；本期區分新模型權重、舊研究新解說及個案，閱讀約五分鐘。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Hy4.1 Flash：長上下文與低啟用參數，一起考驗部署成本</h3><p>騰訊 12 月 24 日公開 <strong>Hy4.1 Flash</strong> 與 <strong>INT4 量化版</strong>權重，官方模型庫和 GitHub 已提供模型卡、使用示例與部署配方。它接受文字和影像、輸出文字，標示最高 <strong>100 萬 token</strong> 上下文。總規模約 <strong>2200 億參數</strong>，其中每個 token 啟用約 <strong>120 億</strong>；這是混合專家模型的計算方式，不能把啟用量直接當成儲存需求。官方 vLLM 範例仍以八路張量並行部署量化版，企業評估時要看實際設備、記憶體與併發負載。<a href="https://huggingface.co/tencent/Hy4.1-flash">騰訊模型卡</a> · <a href="https://huggingface.co/tencent/Hy4.1-flash-INT4">量化版</a> · <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">官方程式庫</a></p>
+<p>架構上，騰訊將稀疏注意力與滑動視窗注意力交替使用，減少長篇輸入時每層都讀遍全部內容的成本；另以較低維度的專家路由和雙詞、三詞表徵補強處理。內建的 DFly2.1 草稿模型用於<strong>推測解碼</strong>：先猜後續 token，再由主模型驗證，以縮短輸出等待；速度收益仍取決於草稿命中率和服務配置。官方稱其在 OSWorld 2.1 電腦操作測試達 <strong>74.9%</strong>，較前代高 6.8 點，且已在 WorkBuddy 提供電腦操作。這是廠商測試與產品範圍，尚不足以推斷企業跨應用流程的成功率。應以相同任務、正確率、延遲與每件完成成本比較，另確認 <strong>Tencent Hy License</strong> 的使用條件。<a href="https://huggingface.co/tencent/Hy4.1-flash">架構與評測</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>機器人規劃者該傳什麼：別把鏡頭已看見的東西再說一次</h3><p>研究團隊 12 月 24 日發表解說文章，對應的<strong>預印本早在 12 月 14 日提交</strong>，並非今天才提出新模型。研究比較六類視覺語言動作模型：若物件已被遮住，給機器人先前觀察或下一步的準確位移資訊，比重述目前畫面更有用。RoboMME 一組目標選擇任務中，準確歷史描述的平均成功率為 <strong>22.2%</strong>，準確三維位移為 <strong>80.9%</strong>；這是帶有參考答案的模擬條件，部署時規劃模型未必能給出同樣準確的位移。另一個關鍵是<strong>訓練與上線訊息要一致</strong>：突然加上或拿掉某種提示，可能讓動作模型表現下降。結果來自模擬、部分實驗只有單一訓練種子，不能等同實體機安全保證。<a href="https://huggingface.co/blog/Choiszt/context-for-vla">研究者解說</a> · <a href="https://arxiv.org/abs/2612.23105">預印本</a></p>
+</article><article class="story"><h3>RAG 評測個案：高分的答案，仍可能附上釣魚連結</h3><p>一位開發者 12 月 24 日公開企業文件問答系統的<strong>實作個案</strong>。原本單一「忠實度」評分為 0.99，卻沒抓到答案附帶釣魚連結、打錯字就拒答，以及可回答的問題被誤拒。其做法是分層檢查：先用規則測檢索是否找到正確段落、角色權限有沒有擋住機密文件，再檢查答案事實與引文，最後才請其他模型評估難以機械判定的品質。作者報告 45 個失敗答案中有 29 個已找到對的文件，問題出在回答步驟；這屬該系統的觀察，測試資料包含內部內容，外部無法直接重跑所有案例。把「檢索錯」和「回答錯」拆開，才能決定該修索引、門檻還是提示。<a href="https://huggingface.co/blog/hfm8tr/rag-implementation-evaluation-using-hf-inference">原始實作記錄</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>遮蔽工位：讓機器人記住它現在看不到的零件</h3><p><strong>假設試點：</strong>產線機器手臂先辨識紅色零件，再移動到會遮住相機視角的裝配站。規劃模型只傳「紅件原位置、下一個可核對目標」等必要資訊，動作模型以相同類型訊息訓練；視野恢復後，用相機與定位治具複核零件。若訊息缺失或位移估算信心不足，控制器暫停並請現場工程師介入。資料前提包括同步影像、機械臂位置與失敗標記；驗收要看實體環境的抓取成功率、碰撞與誤裝次數，而非直接套用模擬分數。<a href="https://huggingface.co/blog/Choiszt/context-for-vla">研究方法與限制</a></p>
+</article><article class="story"><h3>企業知識庫：先查「找到了沒」，再查「回答對了沒」</h3><p><strong>假設試點：</strong>人資助理回答休假規定時，把政策版本、適用身分、來源段落寫入測試題。每次更新模型或檢索設定，都先以固定題組查是否取回正確條款、是否越權取得機密，再讓人工核對少量較難題，校準模型評審。漏答率、錯引率、越權取件數與平均處理時間應分開呈現；制度解釋及個案核准仍由人資負責。這樣能在上線前定位故障，也避免用一個漂亮總分掩蓋關鍵錯誤。<a href="https://huggingface.co/blog/hfm8tr/rag-implementation-evaluation-using-hf-inference">評測個案</a></p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>開放權重的收入空間，落在能否穩定完成流程</h3><p><strong>分析：</strong>Hy4.1 Flash 同時提供原始與量化權重，讓客戶可比較代管 API、自架或第三方部署；然而長上下文和多使用者併發會推高記憶體、推論與監控支出。採購者可用真實文件與工作表任務，記錄每件成功任務的 GPU 時數、延遲、人工複核和失敗重跑成本。供應商若能把部署、升級、權限與回滾包成可驗收服務，較有持續收費的理由；模型參數規格本身不足以決定採購。<a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">官方部署配方</a></p>
+</article><article class="story"><h3>評測與現場資料可能變成獨立採購項</h3><p><strong>分析：</strong>機器人研究指出訓練訊息與現場訊息不一致會造成風險；RAG 個案則指出單一評分無法說明故障來源。客戶可能願意為資料標記、反事實測試、權限測試與持續監控付費，前提是服務能減少誤動作或錯誤回答，而非只增加儀表板。這類預算的驗收應以故障率、調查時間及人員負擔比較，不能把研究中的模擬提升或個案分數直接換算成收入。<a href="https://arxiv.org/abs/2612.23105">機器人研究</a> · <a href="https://huggingface.co/blog/hfm8tr/rag-implementation-evaluation-using-hf-inference">RAG 個案</a></p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核截止：2026 年 12 月 25 日台灣時間 12:49。本次排程延後觸發，以近 24 小時為主，必要時回看 72 小時。騰訊權重於 12 月 24 日公開；機器人研究預印本提交日為 12 月 14 日，12 月 24 日刊出解說；RAG 內容是 12 月 24 日的開發者個案。沒有把舊模型或研究寫成今日新發布。以下為已開啟的一手來源。</p>
+<ul>
+<li><a href="https://huggingface.co/tencent/Hy4.1-flash">騰訊 Hy4.1 Flash 官方模型卡</a></li>
+<li><a href="https://huggingface.co/tencent/Hy4.1-flash-INT4">騰訊 Hy4.1 Flash INT4 模型卡</a></li>
+<li><a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">騰訊 Hy4.1 Flash GitHub 程式庫</a></li>
+<li><a href="https://huggingface.co/blog/Choiszt/context-for-vla">機器人研究者技術解說</a></li>
+<li><a href="https://arxiv.org/abs/2612.23105">機器人研究預印本</a></li>
+<li><a href="https://huggingface.co/blog/hfm8tr/rag-implementation-evaluation-using-hf-inference">企業 RAG 評測實作個案</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-25 · 來源與判斷範圍見文末</div></footer></body></html>

@@ -1,9 +1,10 @@
 # SI 的 AI 工具選報｜2026 年 12 月
 
-共 18 期；HTML 為閱讀版，Markdown 為文字版。
+共 19 期；HTML 為閱讀版，Markdown 為文字版。
 
 | 日期 | 閱讀版 | 文字版 |
 |---|---|---|
+| 2026-12-25 | [HTML](ai-tools-daily-top10-2026-12-25.html) | [Markdown](ai-tools-daily-top10-2026-12-25.md) |
 | 2026-12-24 | [HTML](ai-tools-daily-top10-2026-12-24.html) | [Markdown](ai-tools-daily-top10-2026-12-24.md) |
 | 2026-12-23 | [HTML](ai-tools-daily-top10-2026-12-23.html) | [Markdown](ai-tools-daily-top10-2026-12-23.md) |
 | 2026-12-22 | [HTML](ai-tools-daily-top10-2026-12-22.html) | [Markdown](ai-tools-daily-top10-2026-12-22.md) |
