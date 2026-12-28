@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-28</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 28 · 週一版</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">長上下文新模型，價值要在完整任務裡驗證</p><p>週末最明確的模型更新，是螞蟻集團公開 Ling-3.3-flash 權重與部署配方。瀏覽器端生成工具與資料庫代理安全實作，則分別把「模型在哪裡跑」及「模型能把什麼送進系統」帶到眼前。本期追蹤已交付的能力，也把展示、廠商數據與可驗收的結果分開。</p><div class="hero-meta"><span>2026 年 12 月 28 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><p class="intro">查核截止：2026 年 12 月 28 日台灣時間 09:45。週一涵蓋週末消息；本期區分模型權重、社群工具、實作個案與分析。</p><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Ling-3.3-flash：開放權重已到位，長任務仍要算完整成本</h3><p>螞蟻集團旗下 inclusionAI <strong>12 月 26 日宣布</strong> Ling-3.3-flash，模型卡與權重已公開，授權標示為 MIT。它接受文字、圖片與影片輸入，產生文字；宣稱原生支援 <strong>100 萬 token</strong> 上下文。架構是混合專家模型：總參數約 <strong>5600 億</strong>，每個 token 啟用約 <strong>250 億</strong>。啟用參數較少，有助於減少每步運算，並不等於整套權重只需容納 250 億參數。公開權重讓部署團隊有自行檢驗的條件，實際表現仍須以本地題組確認。<a href="https://developer.ant-ling.com/en/blogs/ling-3.3-flash">官方發布說明</a> · <a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">模型卡</a></p>
+<p>技術變化在長序列處理：72 層中安排 <strong>63 層 KDA、9 層壓縮稀疏注意力 CSA</strong>，讓部分層先選出較相關的歷史內容再計算；團隊也調整專家路由和推測解碼。官方稱，在相同硬體與延遲限制下，12.8 萬至 25.6 萬 token 的程式生成負載，峰值請求吞吐量可達前代 <strong>2.75 倍</strong>；Artificial Analysis 指數由 30 升至 41。這些是指定任務和配置下的結果，不代表所有企業資料都能得到相同速度或正確率。<strong>可放入一百萬 token</strong>也不表示模型能準確找出文件中每一項條款，仍須測試跨頁引用、版本衝突與長文中段的遺漏。模型卡的標準 SGLang 配方使用 <strong>八張 141GB 等級 GPU</strong>；評估自架時，須把權重儲存、長上下文記憶體、併發與維運一起列帳。尤其要用同一套工單或文件題組，比較完成率、延遲、輸出 token 和每件成功成本。<a href="https://developer.ant-ling.com/en/blogs/ling-3.3-flash">架構與評測</a> · <a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">部署配方</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>Diffusers.js Studio：瀏覽器能跑生成模型，設備仍是邊界</h3><p>開發者 <strong>12 月 27 日公開</strong> Diffusers.js Studio：把 Hugging Face 先前發布的 Diffusers.js 包成靜態網頁，提供影像、短影片等生成介面與本機作品庫。作者表示模型權重首次使用時由網路下載，推論在裝置 GPU 上經 WebGPU 執行，作品放在瀏覽器 IndexedDB；專案原始碼也已公開。這是社群工具的新包裝，<strong>Diffusers.js 底層函式庫於 12 月 15 日發布</strong>，不能算作本週末的新基礎模型。作者沒有提供跨裝置的效能或企業隱私稽核；大型模型的下載量、顯示卡記憶體、瀏覽器支援與本機儲存清除，都會影響可用性。<a href="https://huggingface.co/blog/Monster-Code/diffusersjs-studio">作者公告</a> · <a href="https://github.com/mcoder-dev/diffusersjs-studio">原始碼</a> · <a href="https://huggingface.co/blog/diffusersjs">底層函式庫</a></p>
+</article><article class="story"><h3>資料庫代理：把使用者輸入留在參數欄位</h3><p>另一份 <strong>12 月 26 日的開發者實作記錄</strong>，用十二種注入字串測試代理連接資料庫的方式。重點是讓模型選擇經批准的查詢，姓名、工單編號等值則以<strong>綁定參數</strong>傳送，避免文字被拼進 SQL 指令。這是成熟的資料庫防護方法，並非新模型突破；作者的測試也只涵蓋其示範系統與輸入集。OWASP 同樣建議對模型輸出採參數化查詢，並檢查下游權限。企業若讓代理查庫，還須限制可呼叫的工具與資料表、保留操作紀錄，寫入或刪除動作另設人工核准。<a href="https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql">實作記錄</a> · <a href="https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/">OWASP 指引</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>維修文件助理：先讓模型找對版本，再准它填工單</h3><p><strong>假設試點：</strong>設備維修人員問「這台幫浦上次更換軸承後，震動超標要先查什麼？」系統從保養紀錄、型號手冊與感測趨勢找出可引用的段落，Ling-3.3-flash 草擬排查順序；代理只可讀取核准資料，工單編號以綁定參數傳入資料庫。資料前提是設備身分、文件版本與權限已整理。工程師核對引用和現場讀值後才能派工，不能讓模型直接下停機指令。試點應逐件記錄錯引率、漏查率、人工修正時間、平均延遲及每件處理成本；官方長上下文與代理基準分數無法取代這些現場指標。<a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">模型能力</a> · <a href="https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/">資料庫防護</a></p>
+</article><article class="story"><h3>產品設計桌面：本機生成先做草圖，工程檢驗另走流程</h3><p><strong>假設試點：</strong>工業設計團隊以瀏覽器生成設備面板配色與外觀草圖，先用無客戶識別資訊的素材試跑。若公司允許本機推論，IT 要確認模型檔來源、下載流量、裝置相容性和作品保存規則；設計師挑選草圖後，再交 CAD、可製造性與安全規範檢查。驗收不看生成張數，而看草案到可審設計的時間、人工返工量與實際設備故障率。原專案目前只是社群工具，尚無證據顯示可直接納入受管制的工廠工作站。<a href="https://huggingface.co/blog/Monster-Code/diffusersjs-studio">工具說明</a></p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>開放權重讓採購有選擇，也把設備帳攤開</h3><p><strong>分析：</strong>Ling-3.3-flash 的 MIT 權重讓客戶可談代管 API、服務商託管或自架；然而八卡級標準部署配方顯示，「開放」不會自動變成低成本。若單位已有 GPU 叢集，供應商可以靠部署、評測、權限、升級與監控收費；若使用量零散，代管可能更符合成本結構。採購比較應以相同任務、併發峰值與服務等級估算，連同人工複核、失敗重跑和資料治理計入。官方吞吐倍數只說明特定測試的潛力，不能直接換算成節省金額。<a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">官方模型卡</a></p>
+</article><article class="story"><h3>本機生成與安全邊界，可能形成兩種服務收入</h3><p><strong>分析：</strong>瀏覽器端工具減少自建推論伺服器的門檻，卻讓設備相容、模型檔管理及作品留存成為採購問題；資料庫代理則讓查詢模板、參數綁定與稽核紀錄變成必要整合。客戶願意付費的理由可能是「設計草案可在受控裝置製作」或「工單查詢可以追溯且不越權」。服務商需要以真實試點證明交付時間、錯誤率和管理負擔的改善，不能只展示生成畫面或十二條測試字串。<a href="https://github.com/mcoder-dev/diffusersjs-studio">Studio 原始碼</a> · <a href="https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql">代理實作</a></p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核截止：2026 年 12 月 28 日台灣時間 09:45。週一回看 12 月 26–28 日一手公告與實作；Ling-3.3-flash 於 12 月 26 日宣布並有可取得權重，Studio 於 12 月 27 日由社群作者介紹，資料庫文章於 12 月 26 日發布。Diffusers.js 函式庫與 OWASP 指引是背景資料，不列為週末新發布。下列來源均已開啟查核。</p>
+<ul>
+<li><a href="https://developer.ant-ling.com/en/blogs/ling-3.3-flash">Ling-3.3-flash 官方發布說明</a></li>
+<li><a href="https://huggingface.co/inclusionAI/Ling-3.3-flash">Ling-3.3-flash 官方模型卡與部署配方</a></li>
+<li><a href="https://huggingface.co/blog/Monster-Code/diffusersjs-studio">Diffusers.js Studio 作者公告</a></li>
+<li><a href="https://github.com/mcoder-dev/diffusersjs-studio">Diffusers.js Studio 原始碼</a></li>
+<li><a href="https://huggingface.co/blog/diffusersjs">Diffusers.js 原發布說明</a></li>
+<li><a href="https://huggingface.co/blog/prabhatkr/bound-parameters-for-llm-sql">資料庫代理參數綁定實作</a></li>
+<li><a href="https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/">OWASP LLM 輸出處理指引</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-28 · 來源與限制詳見本文</div></footer></body></html>
