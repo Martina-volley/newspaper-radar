@@ -1,0 +1,109 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-30</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 30</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">模型開始分工做決策，長文件的速度帳也有新解法</p><p>今天值得看的變化有兩種：一款開放權重模型專門回答分類、擷取與查核問題；一篇新研究則讓小型草稿模型借用主模型已讀過的長篇內容。兩者都指向同一件事：企業採用 AI 時，該量的是整段工作流程的正確率、延遲與記憶體成本。以下數字來自發布者或論文作者，尚非本報實測。</p><div class="hero-meta"><span>2026 年 12 月 30 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>MOBIUS-1 Flash：讓模型回答明確問題，而非一律生成長文</h3><p>Semantic Router Labs 的 <strong>MOBIUS-1 Flash</strong> 已在官方模型卡提供開放權重，授權標示 Apache-2.0；本期 12 月 30 日查核到 BF16 與 INT4 版本可下載。它接收文字、影像、影片或 PDF，再對預先定義的問題輸出選項、分數、欄位或位置與信心值。這種「決策模型」適合問「這張採購單該交誰審」、「哪個金額是總價」，不代表它能代替通用聊天模型完成所有推理。模型中段權重重複運算，發布者稱 32 層網路有相當於 44 層的計算深度；同一份輸入可供多個問題共用讀取結果。<a href="https://huggingface.co/vllm-sr/mobius-1-flash">官方模型卡</a></p>
+<p>官方自行測試的 Decision Bench 成績為 BF16 <strong>93.1%</strong>、INT4 <strong>92.3%</strong>；INT4 權重約 <strong>6.4 GiB</strong>，官方稱裝入全部擴充功能後可放入 12 GB 顯示卡。這些分數只對應該基準與測試設定，不能直接推成企業單據的可靠度。尤其「信心值」要在自己的資料上做校準：若模型說 90% 有把握，這批案例是否真的約九成正確？模型卡示範使用 <code>trust_remote_code=True</code>，正式部署前還須審查下載程式與依賴套件；本期沒有下載權重或測速。<a href="https://huggingface.co/vllm-sr/mobius-1-flash-INT4">INT4 官方模型卡</a></p>
+</article><article class="story"><h3>LEND：長上下文推測解碼，讓小模型借主模型的閱讀結果</h3><p><strong>12 月 28 日 16:05 UTC 提交、台灣時間 29 日凌晨公開的預印本</strong>提出 LEND。推測解碼是讓較小的「草稿模型」先猜幾個 token，再由主模型一次核對；通常草稿模型讀超長文件時，也要維持龐大的注意力快取。LEND 讓草稿模型只注意近期文字，較遠內容則借用主模型的一組注意力頭及其 KV 快取。KV 快取可理解為推論時保存的「已讀內容線索」，它會吃顯示記憶體。作者說草稿模型只用最長 4,000 token 訓練，仍可處理最長 100 萬 token 的輸入。<a href="https://arxiv.org/abs/2612.45079">研究預印本</a> · <a href="https://github.com/TUDa-HWAI/LEND">作者程式碼</a></p>
+<p>在 Qwen3.5-4B、20 組 3.2 萬至 100 萬 token 的長輸入測試中，作者報告 LendSpark 每步平均被主模型接受 <strong>4.91 token</strong>，原 DSpark 為 <strong>1.87</strong>；在 SGLang 中，解碼速度是單獨主模型的 <strong>3.1 至 3.4 倍</strong>。這是特定模型、框架和解碼階段的研究數據，並非完整問答速度或所有長文件工作負載都會有同倍提升。對企業來說，能否重現還要看文件讀取、檢索、主模型預填充、顯示記憶體與回答品質的總帳。<a href="https://arxiv.org/abs/2612.45079">論文實驗說明</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>代理清理 KV 快取，下一步可能變，也可能省下大量記憶體</h3><p>另一篇 <strong>12 月 28 日提交的預印本</strong>研究代理在長任務中的快取管理。代理每次搜尋或呼叫工具，都會把結果放進上下文；研究者嘗試從 KV 快取移除已處理的工具回覆，保留代理自身訊息，再重播單次模型呼叫。他們在三個開放權重模型的程式與搜尋基準中觀察到：移除最多 <strong>81.4%</strong> 的上下文快取後，相較於把整段歷史清空，下一步動作改變的幅度至少少 <strong>83.7%</strong>；快取遭逐出後，只從保留內容重算，首個 token 最多可快 <strong>12.7 倍</strong>。這些是作者選定條件下的比較，並不保證下一步一定正確，更不能證明整件任務安全。部署時要用真實工具回覆測試錯誤動作、引用遺失與重算成本。<a href="https://arxiv.org/abs/2612.44916">研究預印本</a></p>
+</article><article class="story"><h3>Google 的 12 月回顧：先辨識「彙整」與「今日發布」</h3><p>Google <strong>12 月 29 日刊出月度 AI 回顧</strong>，整理 Gemini Helium、Titanium 等先前公告。它能幫讀者回看模型家族與產品布局，但文章本身沒有把這些模型重新發布一次。本期因此不把回顧裡的既有模型再算成新焦點。這也是讀 AI 新聞的實用檢查：先看文章刊登日，再看模型真正上線日與可用範圍，避免把年度或月度整理誤認成新的開放狀態。<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/">Google 月度原文</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>採購單據：讓決策模型先分流，再由人核准例外</h3><p><strong>假設試點：</strong>一家工廠每天收到數百張請購單與供應商報價。先以 MOBIUS-1 Flash 判斷單據類型、擷取料號與價格，並標出低信心或欄位矛盾的案件；規則系統檢查數量、幣別、核准額度，採購人員處理例外及下單。試點需有已標註的歷史單據，且遮蔽個資與商業機密。驗收不能只看分類準確率，還要看漏送人工複核的高風險件數、欄位誤擷取、每件處理時間與審核負擔。模型卡的信心分數必須用自家單據校準後才能訂自動通過門檻。<a href="https://huggingface.co/vllm-sr/mobius-1-flash">官方問題類型說明</a></p>
+</article><article class="story"><h3>維修知識庫：把長上下文技術先放進離線壓測</h3><p><strong>假設試點：</strong>設備維修助理要查多年手冊、警報紀錄與工單，某些查詢會產生極長上下文。工程團隊可在離線環境對照原本的主模型、LEND 推測解碼，以及工具回覆快取清理策略；每組都用相同問題與文件版本，記錄首字時間、完整回答時間、顯示記憶體峰值、引用正確率和錯誤維修建議。若快取清理後漏掉先前警報，寧可保留更多脈絡；若涉及停機或調參，仍須工程師核對設備編號和操作程序。兩篇論文提供的是測試方法與研究結果，尚不是現場導入證明。<a href="https://arxiv.org/abs/2612.45079">LEND 論文</a> · <a href="https://arxiv.org/abs/2612.44916">快取研究</a></p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>可收費的決策層，要承擔錯分與人工覆核成本</h3><p><strong>分析：</strong>若專用模型能一次讀單據、回答多個固定問題，服務商可提供文件分流、欄位查核和例外案件管理。客戶付款的理由是縮短等待與減少重工；服務商的成本則包括標註資料、信心校準、模型部署、版本更新、錯誤申訴及人工覆核。開放權重增加私有部署選項，但 6.4 GiB 權重大小不能替代實際硬體、併發量和完整系統成本估算。合約應以每件成功處理成本、漏判率及可追溯紀錄驗收。<a href="https://huggingface.co/vllm-sr/mobius-1-flash-INT4">官方模型卡</a></p>
+</article><article class="story"><h3>長文件服務的競爭，可能移向推論與記憶體管理</h3><p><strong>分析：</strong>企業長文件代理的費用不只由模型 token 單價決定。主模型預填充、草稿驗證、KV 快取占用、重算、GPU 等待和人工修正，都會改變每件任務的成本。LEND 與快取清理研究提示服務商可在「相同模型品質、較低延遲或較少顯存」上競爭，但目前只有論文設定下的證據。若要形成採購方案，應交付可重跑的工作負載、品質門檻、峰值成本與失敗回退規則；在本地資料上測出淨效益後，才談服務定價。<a href="https://arxiv.org/abs/2612.45079">LEND 論文</a> · <a href="https://arxiv.org/abs/2612.44916">快取研究</a></p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p><strong>查核截止：2026 年 12 月 30 日台灣時間 09:54。</strong>以最近 24 小時公開資料為主，必要時回看 72 小時；LEND 與快取論文的提交時間均列明，MOBIUS 只確認本期查核時官方權重可取得，未把未證實的上架日寫成發布日。所有性能數字屬作者或發布者測試，本報未下載模型、執行基準或進行現場實測。場域段落是試點構想，商業段落是分析。已開啟的一手來源如下。</p>
+<ul>
+<li><a href="https://huggingface.co/vllm-sr/mobius-1-flash">MOBIUS-1 Flash 官方模型卡</a></li>
+<li><a href="https://huggingface.co/vllm-sr/mobius-1-flash-INT4">MOBIUS-1 Flash INT4 官方模型卡</a></li>
+<li><a href="https://arxiv.org/abs/2612.45079">LEND 研究預印本</a></li>
+<li><a href="https://github.com/TUDa-HWAI/LEND">LEND 作者程式碼</a></li>
+<li><a href="https://arxiv.org/abs/2612.44916">代理 KV 快取研究預印本</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/">Google 12 月 AI 回顧</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-30 · 來源與限制詳見本文</div></footer></body></html>
