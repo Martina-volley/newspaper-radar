@@ -1,0 +1,112 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>你的AI觀察雷達｜2026-12-31</title><style>
+    :root { --ink:#242b29; --muted:#5e6964; --paper:#f6f4ee; --card:#fffefa; --line:#dddcd4; --teal:#155f59; --teal-soft:#e7f2ee; --wine:#69383b; --wine-soft:#f5e9e8; --olive:#696332; --olive-soft:#f3f0df; --shadow:0 16px 40px rgba(25,39,34,.07); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif; line-height:1.72; }
+    a { color:var(--teal); text-underline-offset:3px; }
+    a:hover { color:#0d4541; }
+    .wrap { max-width:1200px; margin:auto; padding:0 28px; }
+    .topbar { border-bottom:1px solid var(--line); background:#fffcf6; }
+    .topbar .wrap { min-height:54px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.06em; color:var(--wine); }
+    .topbar small { color:var(--muted); }
+    .hero { background:linear-gradient(115deg,#173d3b 0%,#295a50 57%,#645934 100%); color:#fff; padding:66px 0 62px; }
+    .eyebrow { display:flex; gap:9px; align-items:center; font-size:.82rem; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#d2e7dc; }
+    .eyebrow::before { content:""; width:24px; height:2px; background:#d9d5a7; }
+    h1 { margin:16px 0 16px; font-size:clamp(2.3rem,5vw,4.25rem); letter-spacing:-.035em; line-height:1.17; }
+    .hero p { max-width:780px; margin:0; color:#e3eee8; font-size:1.1rem; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; }
+    .hero-meta span { border:1px solid #ffffff55; border-radius:30px; padding:5px 13px; font-size:.8rem; color:#f7f7ef; }
+    .layout { display:grid; grid-template-columns:190px minmax(0,1fr); gap:42px; padding-top:42px; padding-bottom:80px; }
+    aside { position:sticky; top:26px; align-self:start; border-left:2px solid var(--line); padding-left:17px; }
+    aside strong { display:block; margin-bottom:12px; color:var(--wine); font-size:.78rem; letter-spacing:.08em; }
+    aside a { display:block; color:var(--muted); text-decoration:none; padding:5px 0; font-size:.88rem; }
+    aside a:hover { color:var(--teal); }
+    main { min-width:0; }
+    section { scroll-margin-top:28px; margin-bottom:48px; }
+    h2 { display:flex; align-items:center; gap:11px; margin:0 0 20px; font-size:1.58rem; line-height:1.3; letter-spacing:-.02em; }
+    h2 .num { font-size:.76rem; letter-spacing:.02em; color:#fff; background:var(--wine); border-radius:6px; padding:3px 8px; }
+    h3 { margin:0 0 9px; font-size:1.17rem; line-height:1.42; }
+    p { margin:0 0 13px; }
+    .intro { font-size:.96rem; color:var(--muted); max-width:800px; }
+    .signal-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+    .signal { padding:22px; border:1px solid var(--line); border-radius:13px; background:var(--card); box-shadow:var(--shadow); }
+    .signal:nth-child(1) { border-top:4px solid var(--wine); }
+    .signal:nth-child(2) { border-top:4px solid var(--teal); }
+    .signal:nth-child(3) { border-top:4px solid var(--olive); }
+    .signal b { display:block; margin-bottom:8px; font-size:.85rem; color:var(--wine); }
+    .signal p { margin:0; font-size:.96rem; }
+    .story { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:27px 30px; box-shadow:var(--shadow); margin-bottom:15px; }
+    .story-head { display:flex; gap:13px; align-items:flex-start; }
+    .story-index { flex:0 0 36px; width:36px; height:36px; display:grid; place-items:center; background:var(--teal-soft); color:var(--teal); border-radius:9px; font-weight:800; }
+    .story h3 { margin-top:1px; }
+    .story .body { margin-left:49px; }
+    .tag { display:inline-block; font-size:.72rem; font-weight:800; border-radius:30px; padding:2px 9px; margin-right:7px; vertical-align:1px; }
+    .fact { background:var(--teal-soft); color:var(--teal); }
+    .view { background:var(--olive-soft); color:var(--olive); }
+    .watch { background:var(--wine-soft); color:var(--wine); }
+    .source { font-size:.83rem; margin:5px 0 0; color:var(--muted); }
+    .compact { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .compact article { background:var(--card); border:1px solid var(--line); border-radius:13px; padding:22px; }
+    .compact h3 { font-size:1.04rem; }
+    .note { background:#eaf0ec; border-left:4px solid var(--teal); padding:17px 20px; border-radius:0 10px 10px 0; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:13px; background:var(--card); }
+    table { width:100%; border-collapse:collapse; min-width:650px; }
+    th,td { text-align:left; vertical-align:top; padding:15px 17px; border-bottom:1px solid var(--line); }
+    tr:last-child td { border-bottom:0; }
+    th { background:#eeede4; color:#3e4d46; font-size:.83rem; }
+    td { font-size:.92rem; }
+    td:first-child { font-weight:700; width:20%; }
+    .legend { margin-top:13px; color:var(--muted); font-size:.83rem; }
+    .titles { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .title-option { border:1px solid var(--line); border-radius:10px; padding:12px 15px; background:var(--card); font-weight:600; }
+    .title-option.recommended { border-color:var(--teal); background:var(--teal-soft); }
+    .title-option span { display:block; color:var(--muted); font-size:.77rem; font-weight:400; }
+    .sources { columns:2; column-gap:30px; padding-left:20px; }
+    .sources li { break-inside:avoid; margin:0 0 10px; padding-left:3px; font-size:.88rem; }
+    footer { border-top:1px solid var(--line); padding:23px 0 35px; color:var(--muted); font-size:.8rem; }
+    @media (max-width:850px) { .layout { grid-template-columns:1fr; gap:0; } aside { position:static; display:flex; flex-wrap:wrap; gap:0 13px; border-left:0; border-bottom:1px solid var(--line); padding:0 0 16px; margin-bottom:30px; } aside strong { flex:0 0 100%; margin-bottom:2px; } .signal-grid { grid-template-columns:1fr; } }
+    @media (max-width:600px) { .wrap { padding-left:18px; padding-right:18px; } .hero { padding:45px 0 42px; } .hero p { font-size:1rem; } .compact,.titles { grid-template-columns:1fr; } .story { padding:21px; } .story .body { margin-left:0; margin-top:12px; } .sources { columns:1; } }
+    @media print { body { background:#fff; } .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; } aside { display:none; } .layout { display:block; } .story,.signal,.compact article { box-shadow:none; break-inside:avoid; } }
+      .edition-title { font-size:clamp(1.3rem,2.4vw,1.85rem); line-height:1.4; margin:0 0 14px; font-weight:700; color:#f1ecd2; }
+    .reading-note { font-size:.83rem; color:var(--muted); margin:14px 0 0; }
+    .section-lead { font-size:1.05rem; line-height:1.8; margin-bottom:23px; }
+    .application-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+    .application { border-top:3px solid var(--teal); background:var(--card); padding:22px; border-radius:10px; }
+    .application h3 { font-size:1.04rem; }
+    .application p { font-size:.94rem; }
+    .check { color:var(--teal); font-size:.84rem!important; margin-bottom:0; }
+    .business-item { border-bottom:1px solid var(--line); padding:0 0 20px; margin-bottom:22px; }
+    .business-item:last-child { border:0; margin:0; padding-bottom:0; }
+    .business-item h3 { font-size:1.1rem; }
+    .source-details { margin:24px 0 0; font-size:.88rem; }
+    .source-details summary { cursor:pointer; color:var(--teal); font-weight:700; }
+    .source-details .sources { margin-top:15px; }
+    @media(max-width:700px) { .application-grid { grid-template-columns:1fr; } }
+  </style></head><body>
+<div class="topbar"><div class="wrap"><span class="brand">你的AI觀察雷達</span><small>2026 / 12 / 31</small></div></div>
+<header class="hero"><div class="wrap"><div class="eyebrow">AI PROGRESS DAILY</div><h1>你的AI觀察雷達</h1><p class="edition-title">影像編修走進長流程，AI 評分模型也開始分工</p><p>今天的模型進展分成兩條線：阿里巴巴把影像生成與反覆編修放進同一款雲端模型；另一個團隊公開專門替文字回答打分的權重。語音與世界模型也有新入口，但可取得性各不相同。讀這些消息，先問模型今天能在哪裡使用，再看宣稱的品質能否在自己的工作資料上重現。</p><div class="hero-meta"><span>2026 年 12 月 31 日</span><span>五分鐘掌握</span><span>一手來源查核</span></div></div></header>
+<div class="wrap layout"><aside><strong>本期導覽</strong><a href="#focus">今天焦點</a><a href="#mustread">不能錯過</a><a href="#applications">場域怎麼用</a><a href="#business">商業訊號亮點</a><a href="#sources">查核範圍與來源</a></aside><main><section id="focus"><h2><span class="num">01</span>今天焦點</h2><article class="story"><h3>Qwen-Image-3.5：同一模型承接生成與多輪編修</h3><p>Qwen 團隊 <strong>12 月 30 日發布 Qwen-Image-3.5</strong>，QwenCloud 同日把 <code>qwen-image-3.5</code> 列入模型清單。它支援文字生圖、以圖改圖，以及連續多輪編修；一次可帶入最多十張參考圖，指定區域或遮罩修改，並直接輸出帶透明通道的 RGBA 圖片。這對商品攝影與廣告製作的意義，是設計師可沿用產品、人物和背景素材逐版修改，不必每次從頭產生。官方宣稱超過一百輪編修仍能維持像素級一致性，這是發布者的測試描述，不能據此保證每張商業圖都不會改壞細節。<a href="https://qwen.ai/blog?id=qwen-image-3.5">Qwen 官方發布</a> · <a href="https://docs.qwencloud.com/models/qwen-image-3-5">QwenCloud 模型文件</a></p>
+<p>目前可確認的是<strong>雲端模型服務已列入官方文件</strong>，本期未找到 Qwen-Image-3.5 可下載權重的官方入口，不把它寫成已開源。QwenCloud 國際部署範圍列出每張輸入圖 <strong>0.008 美元</strong>，輸出 1K 圖 <strong>0.012 美元</strong>、2K 圖 <strong>0.024 美元</strong>；實際帳單還要按送入的參考圖數、重試與修改輪次計算。驗收應用同一批品牌素材比較文字拼寫、商標形狀、人物與產品跨輪一致性、人工修圖時間及版權審核，展示影片只能作為測試線索。<a href="https://docs.qwencloud.com/changelog/models">官方上架紀錄</a> · <a href="https://docs.qwencloud.com/models/qwen-image-3-5">官方計費</a></p>
+</article><article class="story"><h3>Kreflux-Reward-27B：讓專用模型替回答打分</h3><p>Kreflux 團隊 <strong>12 月 30 日公開</strong>文字用獎勵模型 Kreflux-Reward-27B，基於 Qwen3.5-27B，去掉影像編碼器後約 <strong>256 億參數</strong>。它讀入使用者問題與候選回答，單次前向運算輸出一個分數；用途是替多個回答排序或在訓練、評測時提供偏好訊號。「獎勵模型」不是直接回答問題的聊天模型，分數也不是事實正確率。團隊稱其以 <strong>7,023 組人工偏好配對</strong>訓練，在 RewardBench 2 得 <strong>79.33%</strong>，較同團隊 9B 版本高 <strong>4.12 個百分點</strong>；單張 A100 約每秒評分 <strong>9.75 個回答</strong>。以上是作者的資料與測試，不能把它直接當成公司文件審查成績。<a href="https://huggingface.co/blog/Kreflux/kreflux-reward-27b">開發者技術文</a></p>
+<p>它的價值在減少用大型生成模型逐條寫評語的成本，但模型權重約 <strong>47.7 GB</strong>，部署與資料準備仍有代價。導入時要先確認偏好資料是否代表真正的好答案：例如工廠維修問答，語句順暢卻漏掉安全步驟，應被判為不合格。以人工標註的錯誤案例校準排序，並記錄不同產品線、語言和長度的誤判；本報未下載權重或重跑基準。<a href="https://huggingface.co/blog/Kreflux/kreflux-reward-27b">架構、訓練與限制</a></p>
+</article></section><section id="mustread"><h2><span class="num">02</span>不能錯過</h2><article class="story"><h3>Qwen-Audio-4：雲端語音從轉寫到即時互動分成多款服務</h3><p>阿里雲 Model Studio 的 <strong>12 月 30 日上架紀錄</strong>列出 Qwen-Audio-4 系列：ASR 與串流 ASR 處理語音轉寫，TTS 負責語音合成，Live 提供可插話的雙向語音與工具呼叫。串流 ASR 新增可選的即時說話人標記，對多人交接紀錄較實用。與 12 月 29 日報導的 LLaDA3.0-Live 開放權重不同，這裡確認的是<strong>雲端服務供應範圍</strong>；不同區域的模型、費率與資料處理條件須分開查。官方沒有在上架表提供可跨模型直接比較的現場錯誤率。<a href="https://www.alibabacloud.com/help/en/model-studio/newly-released-models">阿里雲官方上架紀錄</a></p>
+</article><article class="story"><h3>MiniCPM-o 5.5：語音、畫面與工具使用的權重已開放</h3><p>OpenBMB 官方專案記錄 <strong>12 月 29 日公開 MiniCPM-o 5.5 權重</strong>，12 月 30 日再加入 Mac 本機執行入口。模型卡列出 BF16、GGUF、GPTQ 等格式，授權標示 Apache-2.0；它把持續接收聲音與畫面、說話、推理和工具執行排在同一時間線。團隊宣稱在指定全雙工評測領先同級模型，並展示硬體優化，但這些是發布方測試。開放權重使第三方能重測，仍須檢查麥克風噪音、影片延遲、工具越權與實際裝置記憶體。<a href="https://huggingface.co/openbmb/MiniCPM-o-5_5">官方模型卡</a> · <a href="https://github.com/OpenBMB/CPM-o-Desktop">官方桌面專案更新</a></p>
+</article><article class="story"><h3>SeedWorld：互動世界模型目前只開放受邀企業預覽</h3><p>ByteDance Seed 團隊 <strong>12 月 29 日宣布 SeedWorld 1.0 Preview</strong>，可從圖片、影片、草圖或 3D 形狀建立場景，控制視角、物件軌跡與事件，並同步生成環境聲。官方稱模型在若干世界模型基準及實體機器人訓練上有改進；原文展示和基準尚不足以推論工廠數位孿生的物理精度。<strong>現階段限受邀企業夥伴</strong>，一般開發者沒有從公告獲得全面使用權。若要拿它訓練機器人，需以真實設備的碰撞、安全距離與失敗案例另行驗證。<a href="https://seed.bytedance.com/en/blog/world-model-seedworld-launch">ByteDance Seed 公告</a></p>
+</article></section><section id="applications"><h2><span class="num">03</span>場域怎麼用</h2><article class="story"><h3>電商圖庫：把「多輪編修」當成可量測流程</h3><p><strong>假設試點：</strong>零售商每週要為同一商品製作多語言促銷圖。設計師先給產品照片、品牌色與核准字樣，讓 Qwen-Image-3.5 改背景、版面和語言，重要素材以遮罩指定不能動的區域。資料前提是有權使用的圖片、字體與商標；每輪保留輸入、輸出和人工修改紀錄。驗收看商品外觀漂移、中文與外文錯字、修圖分鐘數、被退件比例及每張合格圖成本。最終對外刊登由設計與法務人員核准。<a href="https://docs.qwencloud.com/models/qwen-image-3-5">官方編修功能</a></p>
+</article><article class="story"><h3>廠內交接：先把轉寫、說話人與動作權限拆開</h3><p><strong>假設試點：</strong>維修班長交接時錄音，Qwen-Audio-4 ASR 標出不同說話人與時間，再由人員核對設備編號、警報與待辦；現場若需即時問答，可另試 Live 服務。這需要合法錄音通知、雜訊與口音樣本、設備詞庫，以及可追溯的工單來源。驗收看說話人錯置、專有名詞漏辨、交接遺漏、延遲與人工覆核時間。任何停機、派工或參數更動仍由授權人員確認，不能因語音辨識流暢就自動執行。<a href="https://www.alibabacloud.com/help/en/model-studio/newly-released-models">阿里雲語音上架說明</a></p>
+</article></section><section id="business"><h2><span class="num">04</span>商業訊號亮點</h2><article class="story"><h3>影像服務的收入，取決於合格素材而非生成張數</h3><p><strong>分析：</strong>雲端計價讓影像模型容易試用，十張參考圖與多輪修改也會放大帳單。服務商若能把素材授權、品牌規範、多語言檢查及審批接進一條流程，客戶才有理由為「少重做、快上架」付費。報價應按每張通過審核的圖計入輸入圖、輸出圖、失敗重試和人工修正，避免只用單張標價估算效益。<a href="https://docs.qwencloud.com/models/qwen-image-3-5">QwenCloud 計費文件</a></p>
+</article><article class="story"><h3>評分與語音可能成為可替換的專用層</h3><p><strong>分析：</strong>獎勵模型負責候選答案排序，語音系列分開提供轉寫、合成和即時互動，MiniCPM 則增加自架選項。這讓企業能按工作步驟挑服務，卻也增加資料搬移、延遲、權限和評測的整合成本。可收費的服務可能是跨模型品質監測與例外處理；須用同一套真實任務比較每件成功成本、錯誤攔截與人員接手率，才有採購依據。<a href="https://huggingface.co/blog/Kreflux/kreflux-reward-27b">Kreflux 技術文</a> · <a href="https://huggingface.co/openbmb/MiniCPM-o-5_5">MiniCPM 模型卡</a></p>
+</article></section><section id="sources"><h2><span class="num">05</span>查核範圍與來源</h2><p>查核截止：2026 年 12 月 31 日台灣時間 09:52。主窗為 12 月 30 日至今；MiniCPM 權重與 SeedWorld 公告發生在 12 月 29 日，作為 72 小時補充。Qwen-Image 與 Qwen-Audio 已列官方雲端文件，MiniCPM 與 Kreflux 有公開權重或作者技術文，SeedWorld 為受邀預覽。本文的性能數字均依發布者，未獨立重跑；場域與商業段落分別為假設試點與分析。</p>
+<ul>
+<li><a href="https://qwen.ai/blog?id=qwen-image-3.5">Qwen-Image-3.5 官方發布</a></li>
+<li><a href="https://docs.qwencloud.com/models/qwen-image-3-5">QwenCloud 模型與計費文件</a></li>
+<li><a href="https://docs.qwencloud.com/changelog/models">QwenCloud 上架紀錄</a></li>
+<li><a href="https://huggingface.co/blog/Kreflux/kreflux-reward-27b">Kreflux-Reward-27B 開發者技術文</a></li>
+<li><a href="https://www.alibabacloud.com/help/en/model-studio/newly-released-models">阿里雲 Qwen-Audio-4 上架紀錄</a></li>
+<li><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5">MiniCPM-o 5.5 官方模型卡</a></li>
+<li><a href="https://github.com/OpenBMB/CPM-o-Desktop">OpenBMB 桌面專案更新</a></li>
+<li><a href="https://seed.bytedance.com/en/blog/world-model-seedworld-launch">ByteDance SeedWorld 公告</a></li>
+</ul>
+</section></main></div>
+<footer><div class="wrap">你的AI觀察雷達 · 2026-12-31 · 來源與限制詳見本文</div></footer></body></html>
